@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schweigkofler | Baufirma in Südtirol seit 1975</title>
+<meta name="description" content="Baufirma aus Kollmann im Eisacktal: Wohnbau, Hotelbau und Gewerbebau in Südtirol, teil- oder schlüsselfertig. Rund 80 Mitarbeiter, Familienbetrieb in zweiter Generation.">
+<!-- Entwurf: nicht indexieren, bis die Seite freigegeben ist -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c252c">
+<link rel="icon" type="image/svg+xml" href="https://schweigkofler.amstudio.ink/favicon.svg">
+<link rel="preconnect" href="https://schweigkofler.amstudio.ink">
+<link rel="preload" href="fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Ein Icon-Satz für die ganze Seite: 24er-Raster, 2px Strich, runde Enden. -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+</svg>
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="logo" href="https://schweigkofler.amstudio.ink/" aria-label="Schweigkofler, zur Startseite">
+      <img class="logo__light" src="https://schweigkofler.amstudio.ink/_astro/logo-weiss.BhMk9-6h_1VxMHM.webp" alt="" width="254" height="100" decoding="async">
+      <img class="logo__dark" src="https://schweigkofler.amstudio.ink/_astro/logo.DVSyWcKd_Z1oHLee.webp" alt="" width="254" height="100" decoding="async">
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="https://schweigkofler.amstudio.ink/leistungen/">Leistungen</a>
+      <a href="https://schweigkofler.amstudio.ink/projekte/">Projekte</a>
+      <a href="https://schweigkofler.amstudio.ink/wir/">Wir</a>
+      <a href="https://schweigkofler.amstudio.ink/mediathek/">Baustelle</a>
+      <a href="https://schweigkofler.amstudio.ink/immobilien/">Immobilien</a>
+      <a href="https://schweigkofler.amstudio.ink/karriere/">Karriere</a>
+    </nav>
+    <a class="header-phone num" href="tel:+390471654085"><svg class="icon"><use href="#i-phone"/></svg>+39 0471 654 085</a>
+    <a class="btn btn--primary btn--sm header-cta" href="#anfrage">Projekt anfragen</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobil" data-menu>
+      <span class="visually-hidden" data-menu-label>Menü öffnen</span>
+      <svg class="icon icon--open"><use href="#i-menu"/></svg>
+      <svg class="icon icon--close"><use href="#i-close"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobil" data-mobile hidden>
+  <nav class="container" aria-label="Mobile Navigation">
+    <a href="https://schweigkofler.amstudio.ink/leistungen/">Leistungen</a>
+    <a href="https://schweigkofler.amstudio.ink/projekte/">Projekte</a>
+    <a href="https://schweigkofler.amstudio.ink/wir/">Wir</a>
+    <a href="https://schweigkofler.amstudio.ink/mediathek/">Baustelle</a>
+    <a href="https://schweigkofler.amstudio.ink/immobilien/">Immobilien</a>
+    <a href="https://schweigkofler.amstudio.ink/karriere/">Karriere</a>
+    <a href="https://schweigkofler.amstudio.ink/kontakt/">Kontakt</a>
+  </nav>
+  <div class="container mobile-nav__foot">
+    <a class="btn btn--primary btn--lg btn--icon-end" href="#anfrage">Projekt anfragen <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+    <a class="num" href="tel:+390471654085">+39 0471 654 085</a>
+    <a href="mailto:info@schweigkofler.it">info@schweigkofler.it</a>
+  </div>
+</div>
+
+<main id="inhalt">
+
+  <!-- HERO: das Produkt zeigen, sagen was gebaut wird, eine klare Aktion -->
+  <section class="hero">
+    <div class="hero__media media">
+      <img src="https://schweigkofler.amstudio.ink/_astro/hero-alpenroyal.CvYOfkaU_1a8yaE.webp"
+           srcset="https://schweigkofler.amstudio.ink/_astro/hero-alpenroyal.CvYOfkaU_Z2hu9I4.webp 800w, https://schweigkofler.amstudio.ink/_astro/hero-alpenroyal.CvYOfkaU_Zkmqed.webp 1280w, https://schweigkofler.amstudio.ink/_astro/hero-alpenroyal.CvYOfkaU_1a8yaE.webp 1920w"
+           sizes="100vw" width="1920" height="1277" fetchpriority="high" decoding="async"
+           alt="Alpenroyal Grand Hotel in Wolkenstein in der Dämmerung: der beleuchtete Wellnessbereich mit Pool vor den Dolomiten">
+    </div>
+    <div class="container hero__content">
+      <h1>Wir bauen Hotels, Wohnhäuser und Gewerbe&shy;bauten in&nbsp;Südtirol.</h1>
+      <p class="lead">Baufirma aus Kollmann im Eisacktal, seit&nbsp;1975. Teil- oder schlüsselfertig, mit rund 80&nbsp;eigenen Leuten. Damit alles nach Plan läuft.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg btn--icon-end" href="#anfrage">Projekt anfragen <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+        <a class="link link--light" href="https://schweigkofler.amstudio.ink/projekte/">46 Projekte ansehen</a>
+      </div>
+      <p class="hero__credit">Im Bild: Alpenroyal Grand Hotel, Wolkenstein Gröden. Architektur: Arch. Rudolf Perathoner</p>
+    </div>
+  </section>
+
+  <!-- KENNZAHLEN: direkt unter der Behauptung, Tabellenziffern -->
+  <section class="facts" aria-label="Schweigkofler in Zahlen">
+    <dl class="container facts__list">
+      <div class="fact"><dt>gegründet von Alois Schweigkofler</dt><dd class="o-one">1975</dd></div>
+      <div class="fact"><dt>Generation seit 2009</dt><dd>2.</dd></div>
+      <div class="fact"><dt>eigene Mitarbeiter, rund</dt><dd>80</dd></div>
+      <div class="fact"><dt>Bauten im Projektregister</dt><dd>46</dd></div>
+    </dl>
+  </section>
+
+  <!-- LEISTUNGEN: der größte Bereich bekommt die größte Fläche -->
+  <section class="section section--flush-top" id="leistungen" aria-labelledby="h-leistungen">
+    <div class="container">
+      <header class="section__head">
+        <h2 id="h-leistungen" class="o-stem">Hochbau aus einer Hand: Neubau, Umbau und Renovierung.</h2>
+        <p class="lead">Unser Leistungsspektrum umfasst alle Hochbauarbeiten. Wir führen sie teil- oder schlüsselfertig aus, so weit, wie Sie es wünschen.</p>
+      </header>
+
+      <div class="bento">
+        <a class="card card--link card--feature" href="https://schweigkofler.amstudio.ink/leistungen/#hotelbau">
+          <figure class="card__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/granbaita-dolomites.CqXrneJ2_Z2wCsW6.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/granbaita-dolomites.CqXrneJ2_Z1z9VMg.webp 480w, https://schweigkofler.amstudio.ink/_astro/granbaita-dolomites.CqXrneJ2_1arWWb.webp 800w, https://schweigkofler.amstudio.ink/_astro/granbaita-dolomites.CqXrneJ2_Z2wCsW6.webp 1200w, https://schweigkofler.amstudio.ink/_astro/granbaita-dolomites.CqXrneJ2_1w5vpy.webp 1920w"
+                 sizes="(min-width: 900px) 56vw, 92vw" width="1920" height="1277" loading="lazy" decoding="async"
+                 alt="Granbaita Dolomites in Wolkenstein: Hotelfassade mit Holzbalkonen und geschwungener Terrasse">
+            <figcaption>Granbaita Dolomites, Wolkenstein Gröden. Architektur: Perathoner Architects</figcaption>
+          </figure>
+          <div class="card__body">
+            <h3>Hotelbau</h3>
+            <p>Unser größter Bereich. Wir bauen und erweitern Häuser in Gröden, auf der Seiser Alm, am Ritten, in Meran und im Eisacktal, vom Garni bis zum Grand Hotel.</p>
+            <span class="card__more"><span>29 Referenzen ansehen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+
+        <a class="card card--link" href="https://schweigkofler.amstudio.ink/leistungen/#wohnbau">
+          <figure class="card__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/villa-a.DXeGd4o__RGMPa.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/villa-a.DXeGd4o__Z945jm.webp 480w, https://schweigkofler.amstudio.ink/_astro/villa-a.DXeGd4o__RGMPa.webp 800w, https://schweigkofler.amstudio.ink/_astro/villa-a.DXeGd4o__12m1L0.webp 1200w"
+                 sizes="(min-width: 900px) 40vw, 92vw" width="1200" height="711" loading="lazy" decoding="async"
+                 alt="Villa A in Gröden: Wohnhaus mit dunkler Holzfassade auf einer Wiese">
+            <figcaption>Villa A, Gröden. Architektur: Perathoner Architects</figcaption>
+          </figure>
+          <div class="card__body">
+            <h3>Wohnbau</h3>
+            <p>Privathäuser, Villen und Wohnanlagen.</p>
+            <span class="card__more"><span>10 Referenzen ansehen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+
+        <a class="card card--link" href="https://schweigkofler.amstudio.ink/leistungen/#gewerbebau">
+          <figure class="card__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/dolomites-milk.Cdj4yj5T_Z2joJsS.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/dolomites-milk.Cdj4yj5T_Z1bbpL5.webp 480w, https://schweigkofler.amstudio.ink/_astro/dolomites-milk.Cdj4yj5T_Z2joJsS.webp 800w, https://schweigkofler.amstudio.ink/_astro/dolomites-milk.Cdj4yj5T_ZoXSz4.webp 1200w"
+                 sizes="(min-width: 900px) 40vw, 92vw" width="1200" height="783" loading="lazy" decoding="async"
+                 alt="Produktionsgebäude von Dolomites Milk in Vintl in verschneiter Landschaft">
+            <figcaption>Dolomites Milk, Vintl. Architektur: Arch. Ralf Dejaco</figcaption>
+          </figure>
+          <div class="card__body">
+            <h3>Gewerbebau</h3>
+            <p>Büro- und Geschäftsgebäude, Handwerks- und Industriebauten.</p>
+            <span class="card__more"><span>7 Referenzen ansehen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJEKTE: ein Bau groß, drei daneben klein -->
+  <section class="section section--tint" id="projekte" aria-labelledby="h-projekte">
+    <div class="container">
+      <header class="section__head">
+        <h2 id="h-projekte">46 Bauten, hinter denen wir stehen.</h2>
+        <p class="lead">Gebaut nach Entwürfen von bergmeisterwolf, Perathoner Architects, noa* network of architecture, Mahlknecht Comploi, monovolume architecture+design, Walter Angonese, Senoner Tammerle Architekten, Psaier Architekten und weiteren Büros.</p>
+      </header>
+
+      <div class="projects">
+        <figure class="project project--lead">
+          <div class="project__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/mi-coa-apartments.B2WrOTo2_Z1ar6HT.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/mi-coa-apartments.B2WrOTo2_abHKe.webp 480w, https://schweigkofler.amstudio.ink/_astro/mi-coa-apartments.B2WrOTo2_hmpAQ.webp 800w, https://schweigkofler.amstudio.ink/_astro/mi-coa-apartments.B2WrOTo2_Z1ar6HT.webp 1200w, https://schweigkofler.amstudio.ink/_astro/mi-coa-apartments.B2WrOTo2_Z303Bt.webp 1536w"
+                 sizes="(min-width: 1400px) 1280px, 92vw" width="1536" height="920" loading="lazy" decoding="async"
+                 alt="Mi Coa Apartments in St. Christina: zwei Giebelhäuser mit dunkler Holzfassade im Schnee">
+          </div>
+          <figcaption><h3>Mi Coa Apartments</h3><p>St. Christina Gröden. Architektur: GS Projects</p></figcaption>
+        </figure>
+
+        <figure class="project">
+          <div class="project__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/villa-belvedere.C5tHGarb_Z1DmxmC.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/villa-belvedere.C5tHGarb_Z2uz5X8.webp 480w, https://schweigkofler.amstudio.ink/_astro/villa-belvedere.C5tHGarb_Z1DmxmC.webp 800w, https://schweigkofler.amstudio.ink/_astro/villa-belvedere.C5tHGarb_Z1GYD9H.webp 1024w"
+                 sizes="(min-width: 900px) 30vw, 92vw" width="1024" height="1021" loading="lazy" decoding="async"
+                 alt="Villa Belvedere in Venetien: weißer Flachbau mit auskragendem Dach und Pool">
+          </div>
+          <figcaption><h3>Villa Belvedere</h3><p>Venetien. Architektur: Perathoner Architects</p></figcaption>
+        </figure>
+
+        <figure class="project">
+          <div class="project__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/parkhotel-holzner.m9pdX_oe_I8J9h.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/parkhotel-holzner.m9pdX_oe_Z3dMEG.webp 480w, https://schweigkofler.amstudio.ink/_astro/parkhotel-holzner.m9pdX_oe_I8J9h.webp 800w, https://schweigkofler.amstudio.ink/_astro/parkhotel-holzner.m9pdX_oe_1r7xgF.webp 1024w"
+                 sizes="(min-width: 900px) 30vw, 92vw" width="1024" height="981" loading="lazy" decoding="async"
+                 alt="Treppenaufgang im Parkhotel Holzner am Ritten">
+          </div>
+          <figcaption><h3>Parkhotel Holzner</h3><p>Ritten. Architektur: bergmeisterwolf</p></figcaption>
+        </figure>
+
+        <figure class="project">
+          <div class="project__media media">
+            <img src="https://schweigkofler.amstudio.ink/_astro/ballguthof.BaLjlY3y_1G28zX.webp"
+                 srcset="https://schweigkofler.amstudio.ink/_astro/ballguthof.BaLjlY3y_NkoKs.webp 480w, https://schweigkofler.amstudio.ink/_astro/ballguthof.BaLjlY3y_1G28zX.webp 800w, https://schweigkofler.amstudio.ink/_astro/ballguthof.BaLjlY3y_Z2dFa8r.webp 1024w"
+                 sizes="(min-width: 900px) 30vw, 92vw" width="1024" height="668" loading="lazy" decoding="async"
+                 alt="Ballguthof in Lana: dunkler Baukörper mit beleuchteten Fenstern über Weinreben">
+          </div>
+          <figcaption><h3>Ballguthof</h3><p>Lana. Architektur: bergmeisterwolf</p></figcaption>
+        </figure>
+      </div>
+
+      <a class="btn btn--secondary btn--icon-end" href="https://schweigkofler.amstudio.ink/projekte/"><span>Alle 46 Projekte ansehen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- WARUM -->
+  <section class="section" aria-labelledby="h-warum">
+    <div class="container split">
+      <h2 id="h-warum">Sie wissen jederzeit, woran Sie sind.</h2>
+      <div class="reasons">
+        <div>
+          <h3>Kosten, die Sie nachvollziehen</h3>
+          <p>Wer ein Projekt plant, möchte über alle Maßnahmen und Kosten im Bild sein. Unsere Kalkulationen sind so aufgebaut, dass Sie sie nachvollziehen können.</p>
+        </div>
+        <div>
+          <h3>Organisation für komplexe Bauten</h3>
+          <p>Hohe Ansprüche an Organisation, Terminplanung und Durchführung nehmen wir gerne an. Dafür haben wir die Ressourcen und die Erfahrung.</p>
+        </div>
+        <div>
+          <h3>Ein Team, das sich kennt</h3>
+          <p>Rund 80 Mitarbeiter sind über Jahrzehnte zusammengewachsen. Auch kurzfristigen Wünschen kommen wir nach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section section--night section--flush-bottom" aria-labelledby="h-team">
+    <div class="container team">
+      <figure class="team__film">
+        <div class="video" data-video data-title="Teamfilm Wir. Noi. Nëus.">
+          <video muted loop playsinline preload="none" poster="https://schweigkofler.amstudio.ink/_astro/gesicht-03.CQmpwAlv_e6f1Q.webp">
+            <source src="https://schweigkofler.amstudio.ink/video/wir-noi-neus.mp4" type="video/mp4">
+          </video>
+          <span class="video__spinner" aria-hidden="true"></span>
+          <button class="video__toggle" type="button" data-toggle>
+            <svg class="icon icon--play"><use href="#i-play"/></svg>
+            <svg class="icon icon--pause"><use href="#i-pause"/></svg>
+          </button>
+          <p class="video__error">Das Video konnte nicht geladen werden.</p>
+        </div>
+        <figcaption>Teamfilm «Wir. Noi. Nëus.»: Porträts unserer Mitarbeiter</figcaption>
+      </figure>
+      <div class="team__text">
+        <h2 class="quote" id="h-team">„Wir bauen nicht nur im Team, sondern können in allen Situationen aufs Team bauen.“</h2>
+        <p class="lead">Die Leute auf Ihrer Baustelle. Manche sind seit&nbsp;1985 bei uns.</p>
+        <a class="link link--light" href="https://schweigkofler.amstudio.ink/wir/">Über uns <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <ul class="faces" aria-label="Mitarbeiter im Porträt">
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/karl.DGMiTtiZ_Z1hUpak.webp" srcset="https://schweigkofler.amstudio.ink/_astro/karl.DGMiTtiZ_Z1iN4Uh.webp 320w, https://schweigkofler.amstudio.ink/_astro/karl.DGMiTtiZ_Z1hUpak.webp 520w, https://schweigkofler.amstudio.ink/_astro/karl.DGMiTtiZ_1gsqga.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Karl, Maurer, im Team seit 1985"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/helmut.DvRSd7Z7_Z1V6Ck9.webp" srcset="https://schweigkofler.amstudio.ink/_astro/helmut.DvRSd7Z7_Z1P5bNy.webp 320w, https://schweigkofler.amstudio.ink/_astro/helmut.DvRSd7Z7_Z1V6Ck9.webp 520w, https://schweigkofler.amstudio.ink/_astro/helmut.DvRSd7Z7_Z10TnfH.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Helmut, Vorarbeiter, im Team seit 1991"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/richard.D4bKGIDK_xNQ1P.webp" srcset="https://schweigkofler.amstudio.ink/_astro/richard.D4bKGIDK_xSxXj.webp 320w, https://schweigkofler.amstudio.ink/_astro/richard.D4bKGIDK_xNQ1P.webp 520w, https://schweigkofler.amstudio.ink/_astro/richard.D4bKGIDK_Z2op6h4.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Richard, Vorarbeiter, im Team seit 1991"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/luis.CKSrR39M_ZEMCGA.webp" srcset="https://schweigkofler.amstudio.ink/_astro/luis.CKSrR39M_ZFFirx.webp 320w, https://schweigkofler.amstudio.ink/_astro/luis.CKSrR39M_ZEMCGA.webp 520w, https://schweigkofler.amstudio.ink/_astro/luis.CKSrR39M_1SAcIT.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Luis, Magazineur, im Team seit 1991"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/hermann.Byv2v7nV_Z2ruPxH.webp" srcset="https://schweigkofler.amstudio.ink/_astro/hermann.Byv2v7nV_Z2rq8Be.webp 320w, https://schweigkofler.amstudio.ink/_astro/hermann.Byv2v7nV_Z2ruPxH.webp 520w, https://schweigkofler.amstudio.ink/_astro/hermann.Byv2v7nV_ZjwE2F.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Hermann, Steinmaurer, im Team seit 1996"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/paul.D8ThxF6Z_ZTGTS5.webp" srcset="https://schweigkofler.amstudio.ink/_astro/paul.D8ThxF6Z_ZUzzD2.webp 320w, https://schweigkofler.amstudio.ink/_astro/paul.D8ThxF6Z_ZTGTS5.webp 520w, https://schweigkofler.amstudio.ink/_astro/paul.D8ThxF6Z_1DFUxp.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Paul, Kranfahrer, im Team seit 1999"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/markus.CQMhxHaK_Z2hPv4w.webp" srcset="https://schweigkofler.amstudio.ink/_astro/markus.CQMhxHaK_Z2bO4xV.webp 320w, https://schweigkofler.amstudio.ink/_astro/markus.CQMhxHaK_Z2hPv4w.webp 520w, https://schweigkofler.amstudio.ink/_astro/markus.CQMhxHaK_Z1mDg05.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Markus, Maurer, im Team seit 2003"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/alois.CNvL7Btg_ZWEIa.webp" srcset="https://schweigkofler.amstudio.ink/_astro/alois.CNvL7Btg_1yiYCt.webp 320w, https://schweigkofler.amstudio.ink/_astro/alois.CNvL7Btg_ZWEIa.webp 520w, https://schweigkofler.amstudio.ink/_astro/alois.CNvL7Btg_2aTxN3.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Alois, Maurer, im Team seit 2005"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/johann.Mvh7FfWd_2dqyI3.webp" srcset="https://schweigkofler.amstudio.ink/_astro/johann.Mvh7FfWd_2js0eD.webp 320w, https://schweigkofler.amstudio.ink/_astro/johann.Mvh7FfWd_2dqyI3.webp 520w, https://schweigkofler.amstudio.ink/_astro/johann.Mvh7FfWd_Z1Vyk1r.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Johann, Maurer, im Team seit 2006"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/dominik.DbI0jL3v_Z1poyYQ.webp" srcset="https://schweigkofler.amstudio.ink/_astro/dominik.DbI0jL3v_Z1pjR3n.webp 320w, https://schweigkofler.amstudio.ink/_astro/dominik.DbI0jL3v_Z1poyYQ.webp 520w, https://schweigkofler.amstudio.ink/_astro/dominik.DbI0jL3v_HyBvb.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Dominik, Vorarbeiter, im Team seit 2015"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/peter.CHbxppi8_1PPGnV.webp" srcset="https://schweigkofler.amstudio.ink/_astro/peter.CHbxppi8_Z1E4M4m.webp 320w, https://schweigkofler.amstudio.ink/_astro/peter.CHbxppi8_1PPGnV.webp 520w, https://schweigkofler.amstudio.ink/_astro/peter.CHbxppi8_Z12tdSM.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Peter, Lehrling, im Team seit 2017"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/manuel.DHp53JZ6_1VUHJP.webp" srcset="https://schweigkofler.amstudio.ink/_astro/manuel.DHp53JZ6_22W9gq.webp 320w, https://schweigkofler.amstudio.ink/_astro/manuel.DHp53JZ6_1VUHJP.webp 520w, https://schweigkofler.amstudio.ink/_astro/manuel.DHp53JZ6_Z2d4aYE.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Manuel, Vorarbeiter, im Team seit 2018"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/christian.CK1zQcbZ_2prGA9.webp" srcset="https://schweigkofler.amstudio.ink/_astro/christian.CK1zQcbZ_2ktf2x.webp 320w, https://schweigkofler.amstudio.ink/_astro/christian.CK1zQcbZ_2prGA9.webp 520w, https://schweigkofler.amstudio.ink/_astro/christian.CK1zQcbZ_ZYnktP.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Christian, Maurer, im Team seit 2018"></li>
+      <li class="media"><img src="https://schweigkofler.amstudio.ink/_astro/sepp.BFg9RfAw_Z1U1Qyn.webp" srcset="https://schweigkofler.amstudio.ink/_astro/sepp.BFg9RfAw_Z1UTwjk.webp 320w, https://schweigkofler.amstudio.ink/_astro/sepp.BFg9RfAw_Z1U1Qyn.webp 520w, https://schweigkofler.amstudio.ink/_astro/sepp.BFg9RfAw_DlXR7.webp 800w" sizes="(min-width: 900px) 15vw, 44vw" width="1024" height="1024" loading="lazy" decoding="async" alt="Sepp, Maurer, im Team seit 2018"></li>
+    </ul>
+  </section>
+
+  <!-- BAUSTELLE -->
+  <section class="section" aria-labelledby="h-baustelle">
+    <div class="container">
+      <header class="section__head section__head--row">
+        <h2 id="h-baustelle">So sieht es bei uns aus, bevor es fertig ist.</h2>
+        <a class="link" href="https://schweigkofler.amstudio.ink/mediathek/">Zum Baustellen-Tagebuch <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+      </header>
+
+      <ul class="clips">
+        <li class="clip">
+          <div class="video" data-video data-title="Tiefgarage Ciampinoi">
+            <video muted loop playsinline preload="none" poster="https://schweigkofler.amstudio.ink/_astro/ciampinoi-poster.75stYoBh_1e7obS.webp">
+              <source src="https://schweigkofler.amstudio.ink/video/ciampinoi.mp4" type="video/mp4">
+            </video>
+            <span class="video__spinner" aria-hidden="true"></span>
+            <button class="video__toggle" type="button" data-toggle><svg class="icon icon--play"><use href="#i-play"/></svg><svg class="icon icon--pause"><use href="#i-pause"/></svg></button>
+            <p class="video__error">Das Video konnte nicht geladen werden.</p>
+          </div>
+          <h3>Tiefgarage Ciampinoi</h3>
+          <p>Team Helmut, Peter, Paul, Peter, Erich</p>
+        </li>
+        <li class="clip">
+          <div class="video" data-video data-title="Betonieren mit dem Heli">
+            <video muted loop playsinline preload="none" poster="https://schweigkofler.amstudio.ink/_astro/sai-uedli-poster.CtlLL3we_ZsG4KW.webp">
+              <source src="https://schweigkofler.amstudio.ink/video/sai-uedli.mp4" type="video/mp4">
+            </video>
+            <span class="video__spinner" aria-hidden="true"></span>
+            <button class="video__toggle" type="button" data-toggle><svg class="icon icon--play"><use href="#i-play"/></svg><svg class="icon icon--pause"><use href="#i-pause"/></svg></button>
+            <p class="video__error">Das Video konnte nicht geladen werden.</p>
+          </div>
+          <h3>Betonieren mit dem Heli</h3>
+          <p>Team Christian und Michael</p>
+        </li>
+        <li class="clip">
+          <div class="video" data-video data-title="Speicherbecken Col Rodella">
+            <video muted loop playsinline preload="none" poster="https://schweigkofler.amstudio.ink/_astro/hero-col-rodella.BZykb0n2_Z2q9Bd.webp">
+              <source src="https://schweigkofler.amstudio.ink/video/col-rodella.mp4" type="video/mp4">
+            </video>
+            <span class="video__spinner" aria-hidden="true"></span>
+            <button class="video__toggle" type="button" data-toggle><svg class="icon icon--play"><use href="#i-play"/></svg><svg class="icon icon--pause"><use href="#i-pause"/></svg></button>
+            <p class="video__error">Das Video konnte nicht geladen werden.</p>
+          </div>
+          <h3>Speicherbecken Col Rodella</h3>
+          <p>Team Julian</p>
+        </li>
+        <li class="clip">
+          <div class="video" data-video data-title="Apartments Runegg">
+            <video muted loop playsinline preload="none" poster="https://schweigkofler.amstudio.ink/_astro/runegg-poster.DaqS2t1y_26VsT0.webp">
+              <source src="https://schweigkofler.amstudio.ink/video/runegg.mp4" type="video/mp4">
+            </video>
+            <span class="video__spinner" aria-hidden="true"></span>
+            <button class="video__toggle" type="button" data-toggle><svg class="icon icon--play"><use href="#i-play"/></svg><svg class="icon icon--pause"><use href="#i-pause"/></svg></button>
+            <p class="video__error">Das Video konnte nicht geladen werden.</p>
+          </div>
+          <h3>Apartments Runegg</h3>
+          <p>Team Josef, Franz und Michael</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ANFRAGE: die eine Aktion der Seite -->
+  <section class="section section--tint" id="anfrage" aria-labelledby="h-anfrage" data-request-section>
+    <div class="container request">
+      <div class="request__intro">
+        <h2 id="h-anfrage" class="o-stem">Erzählen Sie uns von Ihrem Vorhaben.</h2>
+        <ol class="steps">
+          <li><div><h3>Sie melden sich</h3><p>Mit ein paar Zeilen oder einem Anruf.</p></div></li>
+          <li><div><h3>Wir sehen uns das Vorhaben an</h3><p>Pläne, Grundstück, Zeitrahmen.</p></div></li>
+          <li><div><h3>Sie erhalten eine Kalkulation</h3><p>So aufgebaut, dass Sie jede Position nachvollziehen können.</p></div></li>
+        </ol>
+        <p class="request__phone">Lieber gleich reden? <a class="link num" href="tel:+390471654085"><svg class="icon"><use href="#i-phone"/></svg>+39 0471 654 085</a></p>
+      </div>
+
+      <form class="form" data-request data-mail="info@schweigkofler.it" novalidate>
+        <fieldset class="field">
+          <legend class="label">Was möchten Sie bauen?</legend>
+          <div class="seg" data-seg>
+            <span class="seg__thumb" aria-hidden="true"></span>
+            <label class="seg__opt"><input type="radio" name="art" value="Wohnbau" checked><span>Wohnbau</span></label>
+            <label class="seg__opt"><input type="radio" name="art" value="Hotelbau"><span>Hotelbau</span></label>
+            <label class="seg__opt"><input type="radio" name="art" value="Gewerbebau"><span>Gewerbebau</span></label>
+            <label class="seg__opt"><input type="radio" name="art" value="Umbau / Sanierung"><span>Umbau / Sanierung</span></label>
+            <label class="seg__opt"><input type="radio" name="art" value="Noch offen"><span>Noch offen</span></label>
+          </div>
+        </fieldset>
+
+        <div class="form__row">
+          <div class="field">
+            <label class="label" for="a-ort">Ort des Vorhabens</label>
+            <input class="input" id="a-ort" name="ort" type="text" autocomplete="address-level2" placeholder="z. B. Kastelruth">
+          </div>
+          <div class="field">
+            <label class="label" for="a-zeit">Gewünschter Baubeginn</label>
+            <input class="input" id="a-zeit" name="zeit" type="text" placeholder="z. B. Frühjahr 2027">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="a-text">Ihr Vorhaben in ein paar Sätzen</label>
+          <textarea class="input" id="a-text" name="text" rows="4"></textarea>
+        </div>
+
+        <div class="form__row">
+          <div class="field">
+            <label class="label" for="a-name">Name <span class="label__hint">erforderlich</span></label>
+            <input class="input" id="a-name" name="name" type="text" autocomplete="name" required aria-describedby="a-name-err">
+            <p class="field__error" id="a-name-err" hidden><svg class="icon"><use href="#i-alert"/></svg><span></span></p>
+          </div>
+          <div class="field">
+            <label class="label" for="a-tel">Telefon <span class="label__hint">erforderlich</span></label>
+            <input class="input num" id="a-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="a-tel-err">
+            <p class="field__error" id="a-tel-err" hidden><svg class="icon"><use href="#i-alert"/></svg><span></span></p>
+          </div>
+        </div>
+
+        <div class="form__foot">
+          <button class="btn btn--primary btn--lg btn--icon-end" type="submit">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span data-label>Anfrage senden</span>
+            <svg class="icon icon--arrow"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="form__note">Der Knopf öffnet Ihr E-Mail-Programm mit der fertigen Anfrage. Auf dieser Website wird nichts gespeichert.</p>
+        </div>
+
+        <div class="form__result" data-result hidden>
+          <svg class="icon"><use href="#i-check"/></svg>
+          <div>
+            <p class="form__result-title" role="status" aria-live="polite" data-result-text></p>
+            <p>Nichts passiert? Kopieren Sie die Anfrage und senden Sie sie an <a class="link" href="mailto:info@schweigkofler.it">info@schweigkofler.it</a>.</p>
+            <button class="btn btn--secondary btn--sm" type="button" data-copy>
+              <svg class="icon icon--copy"><use href="#i-copy"/></svg>
+              <svg class="icon icon--done"><use href="#i-check"/></svg>
+              <span data-copy-label>Anfrage kopieren</span>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- AUSSERDEM -->
+  <section class="section" aria-label="Immobilien und Karriere">
+    <div class="container duo">
+      <a class="card card--link card--row" href="https://schweigkofler.amstudio.ink/immobilien/">
+        <figure class="card__media media">
+          <img src="https://schweigkofler.amstudio.ink/_astro/runegg.Xg-maWUN_1tlEgm.webp"
+               srcset="https://schweigkofler.amstudio.ink/_astro/runegg.Xg-maWUN_2tE4Ia.webp 480w, https://schweigkofler.amstudio.ink/_astro/runegg.Xg-maWUN_1tlEgm.webp 800w, https://schweigkofler.amstudio.ink/_astro/runegg.Xg-maWUN_Z1vGYne.webp 1200w"
+               sizes="(min-width: 900px) 20vw, 40vw" width="1200" height="1200" loading="lazy" decoding="async"
+               alt="Apartments Runegg nahe dem Dorfzentrum von St. Ulrich in Gröden">
+        </figure>
+        <div class="card__body">
+          <h3>Immobilien</h3>
+          <p>Wohnungen direkt vom Bauträger, im Eisacktal, am Ritten und in Gröden.</p>
+          <span class="card__more"><span>Objekte ansehen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+      <a class="card card--link card--row" href="https://schweigkofler.amstudio.ink/karriere/">
+        <figure class="card__media media">
+          <img src="https://schweigkofler.amstudio.ink/_astro/lehrlinge.CtU7HArp_6oFVr.webp"
+               srcset="https://schweigkofler.amstudio.ink/_astro/lehrlinge.CtU7HArp_6oFVr.webp 600w, https://schweigkofler.amstudio.ink/_astro/lehrlinge.CtU7HArp_MfstK.webp 1000w, https://schweigkofler.amstudio.ink/_astro/lehrlinge.CtU7HArp_ZNwYC8.webp 1200w"
+               sizes="(min-width: 900px) 20vw, 40vw" width="1200" height="679" loading="lazy" decoding="async"
+               alt="Sieben Lehrlinge der Baufirma Schweigkofler">
+        </figure>
+        <div class="card__body">
+          <h3>Karriere</h3>
+          <p>Kimm zu ins ins Team. Offene Stellen und Lehre zum Maurer.</p>
+          <span class="card__more"><span>7 offene Stellen</span> <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<div class="callbar" data-callbar>
+  <a class="btn btn--on-night" href="tel:+390471654085"><svg class="icon"><use href="#i-phone"/></svg>Anrufen</a>
+  <a class="btn btn--primary" href="#anfrage">Projekt anfragen</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <h2>Direkt</h2>
+        <a class="site-footer__phone num" href="tel:+390471654085">+39 0471 654 085</a>
+        <a href="mailto:info@schweigkofler.it">info@schweigkofler.it</a>
+      </div>
+      <address>
+        <h2>Adresse</h2>
+        Schweigkofler GmbH<br>
+        Am Kuntersweg 15<br>
+        <span class="num">I-39040</span> Kollmann / Barbian (BZ)
+      </address>
+      <nav aria-label="Seiten">
+        <h2>Seiten</h2>
+        <ul class="site-footer__links">
+          <li><a href="https://schweigkofler.amstudio.ink/leistungen/">Leistungen</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/projekte/">Projekte</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/wir/">Wir</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/mediathek/">Baustelle</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/immobilien/">Immobilien</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/karriere/">Karriere</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/bauakademie/">Bauakademie</a></li>
+          <li><a href="https://schweigkofler.amstudio.ink/kontakt/">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Zertifiziert</h2>
+        <ul>
+          <li>KlimaHaus</li>
+          <li class="num">ISO 9001</li>
+          <li class="num">ISO 45001</li>
+          <li>SOA</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__end">
+      <img src="https://schweigkofler.amstudio.ink/_astro/logo-weiss.BhMk9-6h_WS0Vv.webp" alt="Schweigkofler, Baufirma seit 1975" width="279" height="110" loading="lazy" decoding="async">
+      <nav aria-label="Rechtliches und Social Media">
+        <a href="https://www.instagram.com/schweigkoflergmbh/" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/Schweigkofler.Bauunternehmen" rel="noopener">Facebook</a>
+        <a href="https://schweigkofler.amstudio.ink/impressum/">Impressum</a>
+        <a href="https://schweigkofler.amstudio.ink/privacy/">Privacy</a>
+      </nav>
+      <span class="num">MwSt.-Nr. 01310530215</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
