@@ -1,0 +1,4 @@
+.env
+out/
+do_not_contact.txt
+__pycache__/

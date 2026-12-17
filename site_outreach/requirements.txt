@@ -1,0 +1,6 @@
+anthropic>=2.22.0
+beautifulsoup4>=4.12
+requests>=2.32
+python-dotenv>=1.0
+pydantic>=2.7
+playwright>=1.45
