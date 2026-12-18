@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Einpoliger Verteilerplan – Wallbox 11 kW (Garage)</title>
+<style>
+  :root { --ink:#1a1a1a; --new:#1f5fbf; --muted:#777; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color:var(--ink); max-width: 1000px; margin: 24px auto; padding: 0 16px; line-height:1.45; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  svg { width: 100%; height: auto; border: 1px solid #ccc; background:#fff; }
+  svg text { font-family: "Segoe UI", Arial, sans-serif; }
+  h2 { font-size: 18px; margin-top: 28px; border-bottom: 2px solid var(--new); padding-bottom: 4px; }
+  h3 { font-size: 15px; margin-bottom: 4px; }
+  li { margin: 3px 0; }
+  .hint { background:#f4f7fc; border-left: 4px solid var(--new); padding: 8px 12px; }
+  @media print { body { margin: 0; } svg { border: none; } }
+</style>
+</head>
+<body>
+<h1>Übersichtsschaltplan (einpolig) – Ladeeinrichtung Garage</h1>
+<p class="sub">Plan 2 · AC-Wallbox 11 kW, 3 × 16 A + N, 400/230 V, TN-C-S-System · Stand 18.12.2026</p>
+
+<svg viewBox="0 0 1000 1180" xmlns="http://www.w3.org/2000/svg" stroke-linecap="round">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+
+  <!-- ===== Einspeisung ===== -->
+  <text x="250" y="26" text-anchor="middle" font-size="14" font-weight="bold">Netz (VNB) 3/PEN ~ 50 Hz 400/230 V</text>
+  <line x1="250" y1="36" x2="250" y2="80" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="240" y1="64" x2="260" y2="52" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="266" y="62" font-size="11">3/PEN</text>
+
+  <!-- HAK -->
+  <rect x="180" y="80" width="140" height="90" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="186" y="96" font-size="11" font-weight="bold">HAK</text>
+  <line x1="250" y1="80" x2="250" y2="170" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="243" y="105" width="14" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="250" y1="105" x2="250" y2="145" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="335" y="118" font-size="13" font-weight="bold">-F0  Hausanschlusssicherung</text>
+  <text x="335" y="135" font-size="13">NH 3 × 63 A gG</text>
+
+  <!-- SH-Schalter -->
+  <line x1="250" y1="170" x2="250" y2="220" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="245" y1="215" x2="255" y2="225" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="255" y1="215" x2="245" y2="225" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="250" y1="255" x2="234" y2="223" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="196" y="229" width="24" height="18" fill="#fff" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="208" y="242" font-size="11" text-anchor="middle">I&gt;</text>
+  <line x1="220" y1="238" x2="241" y2="238" stroke="#1a1a1a" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="335" y="232" font-size="13" font-weight="bold">-Q0  SH-Schalter (selektiv)</text>
+  <text x="335" y="249" font-size="13">3 × 35 A, Charakteristik E</text>
+
+  <!-- Zähler -->
+  <line x1="250" y1="255" x2="250" y2="300" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="220" y="300" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="250" y="335" font-size="14" text-anchor="middle" font-weight="bold">kWh</text>
+  <text x="335" y="324" font-size="13" font-weight="bold">-P1  Zähler (mME / iMSys)</text>
+  <text x="335" y="341" font-size="13">Zählerplatz nach VDE-AR-N 4100</text>
+
+  <!-- PEN-Aufteilung -->
+  <line x1="250" y1="360" x2="250" y2="430" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="250" cy="395" r="4" fill="#1a1a1a"/>
+  <text x="262" y="399" font-size="12">PEN-Aufteilung → N + PE (ab hier TN-S), Anschluss an HES/PAS</text>
+
+  <!-- Sammelschiene -->
+  <line x1="110" y1="430" x2="900" y2="430" stroke="#1a1a1a" stroke-width="5"/>
+  <text x="900" y="420" font-size="13" text-anchor="end" font-weight="bold">Sammelschiene Verteiler 3/N/PE 400/230 V</text>
+
+  <!-- ===== Abgang 1: SPD ===== -->
+  <line x1="150" y1="430" x2="150" y2="470" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="135" y="470" width="30" height="50" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="141" y1="512" x2="159" y2="478" stroke="#1a1a1a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="150" y1="520" x2="150" y2="556" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="132" y1="556" x2="168" y2="556" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="138" y1="563" x2="162" y2="563" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="144" y1="570" x2="156" y2="570" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="150" y="594" font-size="13" text-anchor="middle" font-weight="bold">-F2  SPD Typ 1+2</text>
+  <text x="150" y="610" font-size="12" text-anchor="middle">(Kombiableiter, bestehend)</text>
+
+  <!-- ===== Abgang 2: Bestand ===== -->
+  <line x1="400" y1="430" x2="400" y2="470" stroke="#888" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="320" y="470" width="180" height="90" fill="#f6f6f6" stroke="#888" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="410" y="497" font-size="13" text-anchor="middle" fill="#555" font-weight="bold">Bestehende Stromkreise</text>
+  <text x="410" y="515" font-size="12" text-anchor="middle" fill="#555">RCD-Gruppen Typ A + LS</text>
+  <text x="410" y="533" font-size="12" text-anchor="middle" fill="#555">(siehe Verteilerplan 1)</text>
+
+  <!-- ===== Abgang 3: NEU Wallbox ===== -->
+  <rect x="560" y="442" width="425" height="650" fill="#eef4ff" stroke="#1f5fbf" stroke-width="1.2" stroke-dasharray="8,4"/>
+  <text x="975" y="462" font-size="14" text-anchor="end" font-weight="bold" fill="#1f5fbf">NEU: Endstromkreis Wallbox</text>
+
+  <line x1="650" y1="430" x2="650" y2="500" stroke="#1f5fbf" stroke-width="2.5"/>
+  <line x1="640" y1="477" x2="660" y2="465" stroke="#1f5fbf" stroke-width="1.5"/>
+  <text x="666" y="475" font-size="11" fill="#1f5fbf">3/N/PE</text>
+
+  <!-- RCD -Q1 -->
+  <line x1="650" y1="535" x2="634" y2="503" stroke="#1f5fbf" stroke-width="2.5"/>
+  <line x1="650" y1="535" x2="650" y2="610" stroke="#1f5fbf" stroke-width="2.5"/>
+  <ellipse cx="650" cy="565" rx="14" ry="7" fill="none" stroke="#1f5fbf" stroke-width="1.5"/>
+  <rect x="596" y="527" width="26" height="20" fill="#fff" stroke="#1f5fbf" stroke-width="1.2"/>
+  <text x="609" y="541" font-size="11" text-anchor="middle" fill="#1f5fbf">IΔ</text>
+  <line x1="622" y1="537" x2="641" y2="519" stroke="#1f5fbf" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="636" y1="565" x2="609" y2="547" stroke="#1f5fbf" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="690" y="508" font-size="13" font-weight="bold">-Q1  RCD 4-polig (nur für Wallbox)</text>
+  <text x="690" y="525" font-size="13">I<tspan font-size="9" dy="3">n</tspan><tspan dy="-3"> = 40 A,  I</tspan><tspan font-size="9" dy="3">Δn</tspan><tspan dy="-3"> = 30 mA</tspan></text>
+  <text x="690" y="542" font-size="13">Typ A – wenn Wallbox RDC-DD (6 mA DC) hat,</text>
+  <text x="690" y="559" font-size="13">sonst Typ B (allstromsensitiv)</text>
+
+  <!-- LS -F1 -->
+  <line x1="645" y1="605" x2="655" y2="615" stroke="#1f5fbf" stroke-width="1.5"/>
+  <line x1="655" y1="605" x2="645" y2="615" stroke="#1f5fbf" stroke-width="1.5"/>
+  <line x1="650" y1="645" x2="634" y2="613" stroke="#1f5fbf" stroke-width="2.5"/>
+  <rect x="596" y="619" width="26" height="20" fill="#fff" stroke="#1f5fbf" stroke-width="1.2"/>
+  <text x="609" y="633" font-size="11" text-anchor="middle" fill="#1f5fbf">I&gt;</text>
+  <line x1="622" y1="629" x2="641" y2="629" stroke="#1f5fbf" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="650" y1="645" x2="650" y2="716" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="690" y="616" font-size="13" font-weight="bold">-F1  LS-Schalter 3-polig</text>
+  <text x="690" y="633" font-size="13">B 16 A, 6 kA</text>
+  <text x="690" y="650" font-size="12" fill="#555">(C 16 A nur nach Herstellerangabe)</text>
+
+  <!-- Klemme -X1 -->
+  <circle cx="650" cy="720" r="4.5" fill="#fff" stroke="#1f5fbf" stroke-width="2"/>
+  <text x="690" y="724" font-size="13" font-weight="bold">-X1  Abgangsklemmen (5-polig)</text>
+
+  <!-- Ortsgrenze -->
+  <line x1="565" y1="752" x2="980" y2="752" stroke="#999" stroke-width="1" stroke-dasharray="2,4"/>
+  <text x="570" y="746" font-size="11" fill="#777">Verteiler</text>
+  <text x="570" y="767" font-size="11" fill="#777">Garage</text>
+
+  <!-- Leitung -W1 -->
+  <line x1="650" y1="725" x2="650" y2="940" stroke="#1f5fbf" stroke-width="2.5"/>
+  <line x1="640" y1="806" x2="660" y2="794" stroke="#1f5fbf" stroke-width="1.5"/>
+  <text x="616" y="804" font-size="11" fill="#1f5fbf" text-anchor="end">3/N/PE</text>
+  <text x="690" y="800" font-size="13" font-weight="bold">-W1  NYM-J 5 × 2,5 mm²</text>
+  <text x="690" y="817" font-size="13">l ≈ 20 m, Verlegeart C (auf Wand)</text>
+  <text x="690" y="834" font-size="12" fill="#555">bei Häufung, Wärmedämmung oder großer</text>
+  <text x="690" y="850" font-size="12" fill="#555">Länge: NYM-J 5 × 4 mm²</text>
+  <text x="690" y="867" font-size="13">ΔU ≈ 1,0 %  (≤ 3 % ab Zähler)</text>
+
+  <!-- Wallbox -E1 -->
+  <rect x="575" y="940" width="150" height="130" rx="8" fill="#fff" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="650" y="965" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Wallbox</text>
+  <text x="650" y="984" font-size="13" text-anchor="middle">11 kW · Mode 3</text>
+  <text x="650" y="1001" font-size="12" text-anchor="middle">3 × 16 A + N, 400 V</text>
+  <rect x="595" y="1012" width="110" height="22" fill="#eef4ff" stroke="#1f5fbf" stroke-width="1"/>
+  <text x="650" y="1027" font-size="11" text-anchor="middle">RDC-DD 6 mA DC</text>
+  <text x="650" y="1056" font-size="12" text-anchor="middle">Ladedose / -kabel Typ 2</text>
+  <text x="745" y="965" font-size="13" font-weight="bold">-E1  AC-Ladepunkt</text>
+  <text x="745" y="982" font-size="12">Dauerlast, Gleichzeitigkeitsfaktor 1</text>
+  <text x="745" y="999" font-size="12">Anmeldung beim VNB (≤ 12 kVA)</text>
+  <text x="745" y="1016" font-size="12">steuerbar nach § 14a EnWG</text>
+  <text x="745" y="1033" font-size="12">(Steuerbox/Schnittstelle vorsehen)</text>
+
+  <!-- ===== Bemessung ===== -->
+  <rect x="25" y="660" width="510" height="300" fill="#fafafa" stroke="#bbb" stroke-width="1"/>
+  <text x="40" y="686" font-size="14" font-weight="bold">Bemessung / Nachweise</text>
+  <text x="40" y="714" font-size="12.5">Betriebsstrom:</text>
+  <text x="60" y="732" font-size="12.5">I<tspan font-size="9" dy="3">b</tspan><tspan dy="-3"> = P / (√3 · U · cos φ) = 11 000 W / (√3 · 400 V · 1) ≈ 15,9 A</tspan></text>
+  <text x="40" y="760" font-size="12.5">Überlastschutz (DIN VDE 0100-430):</text>
+  <text x="60" y="778" font-size="12.5">I<tspan font-size="9" dy="3">b</tspan><tspan dy="-3"> ≤ I</tspan><tspan font-size="9" dy="3">n</tspan><tspan dy="-3"> ≤ I</tspan><tspan font-size="9" dy="3">z</tspan><tspan dy="-3">:  15,9 A ≤ 16 A ≤ 24 A  (2,5 mm², Verlegeart C) ✓</tspan></text>
+  <text x="60" y="796" font-size="12.5">I<tspan font-size="9" dy="3">2</tspan><tspan dy="-3"> ≤ 1,45 · I</tspan><tspan font-size="9" dy="3">z</tspan><tspan dy="-3">:  1,45 · 16 A = 23,2 A ≤ 34,8 A ✓</tspan></text>
+  <text x="40" y="824" font-size="12.5">Spannungsfall (κ = 56 m/(Ω·mm²), l = 20 m):</text>
+  <text x="60" y="842" font-size="12.5">ΔU = √3 · I · l · cos φ / (κ · A) = √3 · 16 · 20 / (56 · 2,5) ≈ 3,96 V ≈ 0,99 %</text>
+  <text x="40" y="870" font-size="12.5">Schutz durch Abschaltung, TN-S (t<tspan font-size="9" dy="3">a</tspan><tspan dy="-3"> ≤ 0,4 s):</tspan></text>
+  <text x="60" y="888" font-size="12.5">Z<tspan font-size="9" dy="3">s</tspan><tspan dy="-3"> ≤ U</tspan><tspan font-size="9" dy="3">0</tspan><tspan dy="-3"> / I</tspan><tspan font-size="9" dy="3">a</tspan><tspan dy="-3"> = 230 V / (5 · 16 A) ≈ 2,88 Ω  (B 16)</tspan></text>
+  <text x="40" y="916" font-size="12.5">Selektivität: -F1 (B 16) → -Q0 (E 35 A) → -F0 (63 A gG)</text>
+  <text x="40" y="940" font-size="12.5">Drehfeld: Rechtsdrehfeld an der Wallbox prüfen</text>
+
+  <!-- Legende -->
+  <text x="25" y="1000" font-size="13" font-weight="bold">Legende</text>
+  <line x1="30" y1="1022" x2="70" y2="1022" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="80" y="1026" font-size="12">neu zu errichten</text>
+  <line x1="30" y1="1046" x2="70" y2="1046" stroke="#888" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="80" y="1050" font-size="12">Bestand (Verteilerplan 1)</text>
+  <line x1="40" y1="1076" x2="60" y2="1064" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="50" y1="1060" x2="50" y2="1080" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80" y="1074" font-size="12">Leiteranzahl (3/N/PE = 5 Leiter)</text>
+  <text x="300" y="1026" font-size="12">-F0 Sicherung · -Q0 SH-Schalter · -P1 Zähler</text>
+  <text x="300" y="1050" font-size="12">-Q1 RCD · -F1 LS · -X1 Klemme · -W1 Leitung</text>
+  <text x="300" y="1074" font-size="12">-F2 Überspannungsschutz · -E1 Ladepunkt</text>
+
+  <!-- Schriftfeld -->
+  <rect x="25" y="1110" width="960" height="50" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="520" y1="1110" x2="520" y2="1160" stroke="#1a1a1a"/>
+  <line x1="760" y1="1110" x2="760" y2="1160" stroke="#1a1a1a"/>
+  <text x="40" y="1132" font-size="13" font-weight="bold">Übersichtsschaltplan (einpolig) – Ladeeinrichtung Garage</text>
+  <text x="40" y="1150" font-size="12">Wallbox 11 kW, 3 × 16 A + N · DIN VDE 0100-722 · VDE-AR-N 4100</text>
+  <text x="535" y="1132" font-size="12">Anlage: EFH, TN-C-S</text>
+  <text x="535" y="1150" font-size="12">Datum: 18.12.2026</text>
+  <text x="775" y="1132" font-size="12">Plan-Nr.: 2</text>
+  <text x="775" y="1150" font-size="12">Blatt 1 von 1</text>
+</svg>
+
+<h2>Zusatzfrage: Fehlerstrom- und Leitungsschutz bei einer AC-Wallbox</h2>
+
+<h3>Fehlerstromschutz (DIN VDE 0100-722)</h3>
+<ul>
+  <li><b>Eigene RCD für jeden Ladepunkt</b>, I<sub>Δn</sub> ≤ 30 mA. Die RCD darf nicht mit anderen Stromkreisen geteilt werden.</li>
+  <li><b>Mindestens Typ A</b>, die RCD muss alle aktiven Leiter einschließlich N trennen (4-polig).</li>
+  <li><b>Gleichfehlerströme:</b> Ein Fahrzeug kann glatte Gleichfehlerströme verursachen. Diese können eine RCD Typ A „blenden“, sodass sie nicht mehr auslöst. Deshalb gilt eins von beidem:
+    <ul>
+      <li>RCD <b>Typ B</b> (allstromsensitiv) im Verteiler <b>oder</b></li>
+      <li>RCD Typ A bzw. F plus <b>Gleichfehlerstrom-Erkennung ≥ 6 mA DC (RDC-DD)</b>. Sie ist bei den meisten Wallboxen schon eingebaut (Datenblatt prüfen).</li>
+    </ul>
+  </li>
+  <li><b>Kein Abgang hinter einer bestehenden RCD Typ A</b>: Der Wallbox-Stromkreis wird direkt an der Sammelschiene angeschlossen. Sonst könnte ein Gleichfehlerstrom die RCD vor der Wallbox und damit den Schutz der übrigen Stromkreise ausschalten. Eine RCD Typ B darf nicht hinter einer RCD Typ A oder F liegen.</li>
+  <li>RCBOs (FI/LS-Schalter) sind zulässig, wenn sie die gleichen Anforderungen erfüllen.</li>
+</ul>
+
+<h3>Leitungsschutz / Überstromschutz</h3>
+<ul>
+  <li><b>Eigener Endstromkreis</b> für jeden Ladepunkt mit eigener Überstrom-Schutzeinrichtung (hier LS B 16 A 3-polig).</li>
+  <li><b>Dauerlast:</b> Geladen wird über Stunden mit voller Leistung, der Gleichzeitigkeitsfaktor ist 1. Bemessung nach I<sub>b</sub> ≤ I<sub>n</sub> ≤ I<sub>z</sub> mit Reduktionsfaktoren für Häufung, Umgebungstemperatur und Wärmedämmung. Im Zweifel den größeren Querschnitt wählen (5 × 4 mm²).</li>
+  <li><b>Spannungsfall</b> begrenzen (≤ 3 % ab Zähler), besonders bei langen Leitungen zur Garage.</li>
+  <li><b>Abschaltbedingung</b> im TN-System nachweisen (Schleifenimpedanz Z<sub>s</sub>). Dazu Charakteristik und Kurzschlussfestigkeit des LS (≥ 6 kA) passend wählen.</li>
+  <li><b>Selektivität</b> zum vorgeschalteten SH-Schalter bzw. den Hausanschlusssicherungen sicherstellen.</li>
+  <li><b>Herstellerangaben</b> der Wallbox beachten (vorgegebener LS, maximaler Querschnitt an den Klemmen).</li>
+</ul>
+
+<h3>Weitere Punkte</h3>
+<ul>
+  <li><b>Netzbetreiber:</b> Wallboxen bis 12 kVA sind anmeldepflichtig, über 12 kVA genehmigungspflichtig. Ab 4,2 kW gelten sie als steuerbare Verbrauchseinrichtung nach § 14a EnWG.</li>
+  <li><b>Überspannungsschutz</b> nach DIN VDE 0100-443/-534 vorsehen.</li>
+  <li><b>Erstprüfung</b> nach DIN VDE 0100-600: Isolationswiderstand, Schutzleiter, Z<sub>s</sub>, RCD-Auslösung (bei Typ B auch mit Gleichstrom), Drehfeld. Danach Prüfprotokoll erstellen.</li>
+</ul>
+<p class="hint">Annahmen für den Plan: TN-C-S-Netz, Leitungslänge ca. 20 m, Verlegung auf der Wand (Verlegeart C), Wallbox mit eingebauter 6-mA-DC-Erkennung. Bei anderen Bedingungen müssen RCD-Typ, Querschnitt und LS neu bemessen werden.</p>
+</body>
+</html>
