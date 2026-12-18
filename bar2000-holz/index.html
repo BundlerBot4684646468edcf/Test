@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bar 2000 Café · St. Christina in Gröden</title>
+<meta name="description" content="Bar 2000 Café in St. Christina, Gröden. Täglich 6 bis 21 Uhr, Dienstag Ruhetag. Spielecke im 2. Stock.">
+<meta name="theme-color" content="#3e1e0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/fassade-abend.jpg">
+<script>document.documentElement.classList.add('zu')</script>
+<style>
+/* Entwurf 5 „Holz": geschnitzte Stube als Hero.
+   Bretterwand, hängendes Wirtshausschild, zwei Fenster mit Läden, die beim Laden aufgehen. */
+:root{
+  --creme:#fbf0db;
+  --gold:#e3a25a;
+  --tinte:#2b1408;
+  --brett:92px;
+  --serif:"Alegreya",Georgia,serif;
+  --caps:"Alegreya Sans SC","Alegreya",sans-serif;
+  /* Maserung: senkrechte Fasern, dunkel, für Bretter */
+  --maser:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='900'%3E%3Cfilter id='f' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.07 0.0028' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .07 0 0 0 0 .02 2.1 0 0 0 -.72'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  /* feinere, hellere Maserung für Läden und Rahmen */
+  --maser-fein:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='480'%3E%3Cfilter id='f' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.11 0.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .14 0 0 0 0 .03 1.5 0 0 0 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  /* waagrechte Maserung für Balken */
+  --maser-quer:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='160'%3E%3Cfilter id='f' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.09' numOctaves='4' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .06 0 0 0 0 .01 1.9 0 0 0 -.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;background:#3e1e0b}
+body{
+  min-height:100svh;overflow-x:clip;color:var(--creme);font:500 17px/1.4 var(--serif);
+  background-color:#87461b;
+  background-image:
+    linear-gradient(90deg,rgba(38,13,2,.62) 0 2px,rgba(255,196,128,.13) 2px 4px,transparent 4px),
+    var(--maser),
+    linear-gradient(90deg,rgba(0,0,0,.14),rgba(255,226,180,.05) 38%,rgba(0,0,0,.04) 70%,rgba(0,0,0,.18)),
+    linear-gradient(90deg,rgba(255,180,100,.07) 0 33.3%,rgba(40,12,0,.10) 33.3% 66.6%,transparent 66.6%),
+    radial-gradient(120% 70% at 50% 18%,rgba(255,178,96,.22),transparent 62%),
+    linear-gradient(180deg,transparent 60%,rgba(30,10,0,.35));
+  background-size:var(--brett) 100%,420px 900px,var(--brett) 100%,calc(var(--brett)*3) 100%,100% 100%,100% 100%;
+}
+a{color:inherit}
+
+/* ---------- Leiste oben ---------- */
+.leiste{
+  position:relative;z-index:5;height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 10px;
+  background:var(--maser-quer) 0 0/600px 160px,linear-gradient(180deg,#6d3815,#552a0f 55%,#47220b);
+  box-shadow:inset 0 2px 0 rgba(255,200,140,.25),inset 0 -2px 0 rgba(0,0,0,.4),0 6px 14px rgba(20,6,0,.55);
+  border-bottom:3px solid #2f1606;
+}
+.leiste .rosette{width:44px;height:44px;flex:none}
+.leiste .marke{display:none;align-items:center;gap:10px;text-decoration:none;font:700 23px/1 var(--caps);letter-spacing:.02em}
+.leiste .marke img{height:40px;width:auto}
+.leiste .marke b{color:var(--gold)}
+.leiste .trenn{display:none;width:2px;height:34px;background:linear-gradient(transparent,rgba(255,220,170,.5),transparent)}
+.leiste nav{display:flex;align-items:center;gap:10px;font:500 19px/1 var(--serif);text-shadow:0 1px 2px #000}
+.leiste nav a{text-decoration:none;padding:10px 2px}
+.leiste nav a:hover{color:var(--gold)}
+.leiste nav i{width:5px;height:5px;border-radius:50%;background:var(--creme);opacity:.85}
+.leiste .mitte{display:flex;align-items:center;gap:22px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;padding:0 0 70px}
+
+.schild{width:min(84vw,560px);margin-top:-6px;transform-origin:50% 0;animation:pendeln 7s ease-in-out infinite alternate;filter:drop-shadow(0 18px 16px rgba(25,8,0,.55))}
+.schild svg{display:block;width:100%;height:auto;overflow:visible}
+@keyframes pendeln{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}
+
+.ort{margin:6px 0 18px;font:italic 500 clamp(22px,6.2vw,34px)/1.1 var(--serif);letter-spacing:.01em;text-shadow:0 2px 3px rgba(0,0,0,.65),0 0 18px rgba(0,0,0,.35)}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.reihe{display:flex;flex-direction:column;align-items:center;gap:26px;width:100%}
+
+/* Fenster */
+.fenster{--w:min(62vw,500px);width:var(--w);position:relative;margin:0}
+.krone,.bank{display:block;height:auto;overflow:visible;position:relative}
+.krone{width:116%;margin:0 -8% -6.5%;z-index:2}
+.bank{width:112%;margin:-2.2% -6% 0;z-index:4}
+
+.rahmen{
+  position:relative;padding:5.2%;perspective:1100px;z-index:1;
+  background:var(--maser-fein) 0 0/240px 480px,linear-gradient(90deg,#b8692b,#dc944e 18%,#c97d3a 50%,#e09a55 82%,#b0622a);
+  border-radius:6px;
+  box-shadow:inset 0 0 0 2px rgba(70,28,5,.55),inset 3px 3px 0 1px rgba(255,214,160,.35),inset -3px -3px 0 1px rgba(70,28,5,.45),0 14px 22px rgba(25,8,0,.5);
+}
+.oeffnung{
+  position:relative;aspect-ratio:4/3.3;overflow:hidden;container-type:inline-size;background:#1b0d05;
+  border-radius:50% 50% 3px 3px/9% 9% 3px 3px;
+  box-shadow:0 0 0 3px #6b3010,0 0 0 5px rgba(255,210,150,.45);
+}
+.oeffnung img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease-out}
+html:not(.zu) .oeffnung img{transform:scale(1)}
+.oeffnung::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 38%,rgba(20,8,2,.35) 58%,rgba(20,8,2,.82));
+  box-shadow:inset 0 10px 18px rgba(0,0,0,.65),inset 0 -6px 12px rgba(0,0,0,.5)}
+.text{position:absolute;left:0;right:0;bottom:7%;z-index:1;text-align:center;text-shadow:0 2px 4px rgba(0,0,0,.75),0 0 20px rgba(0,0,0,.45);
+  opacity:0;transform:translateY(10px);transition:opacity .9s 1.2s,transform .9s 1.2s}
+html:not(.zu) .text{opacity:1;transform:none}
+.text .klein{display:block;font:700 9cqw/1 var(--serif)}
+.text .gross{display:block;font:800 13.2cqw/1.02 var(--serif);letter-spacing:-.01em;font-variant-numeric:lining-nums}
+.text .titel{display:block;font:800 14cqw/1 var(--serif)}
+.text .linie{display:flex;align-items:center;justify-content:center;gap:4cqw;margin-top:2.2cqw;font:700 6.6cqw/1.1 var(--serif)}
+.text .linie::before,.text .linie::after{content:"";width:10cqw;height:2px;background:currentColor;opacity:.9;box-shadow:0 1px 2px rgba(0,0,0,.6)}
+
+/* Fensterläden */
+.laden{
+  position:absolute;top:-1.5%;bottom:-1.5%;width:46%;z-index:3;
+  background:var(--maser-fein) 0 0/240px 480px,linear-gradient(90deg,#c27333,#e7a660 45%,#d38a44 70%,#bd6d2f);
+  border-radius:5px;
+  box-shadow:inset 0 0 0 2px rgba(80,32,6,.6),inset 3px 3px 0 rgba(255,218,166,.38),inset -3px -3px 0 rgba(70,28,4,.42);
+  transition:transform 1.8s cubic-bezier(.32,.06,.18,1),filter 1.8s;
+}
+.laden.l{left:0;transform-origin:0 50%;transform:rotateY(-114deg);filter:brightness(.93)}
+.laden.r{right:0;transform-origin:100% 50%;transform:rotateY(114deg);filter:brightness(.88)}
+.zu .laden.l,.zu .laden.r{transform:rotateY(0);filter:none;width:50%}
+.fenster:nth-child(2) .laden{transition-delay:.35s}
+.laden::before,.laden::after{content:"";position:absolute;left:15%;right:15%;height:40%;border-radius:2px;
+  background:repeating-linear-gradient(180deg,#6e320c 0 1.6px,#f2b36d 1.6px 3.4px,#d88d43 3.4px 7.6px,#a85b22 7.6px 10.5px);
+  box-shadow:inset 0 0 0 2px #6a2f0b,inset 0 4px 5px rgba(0,0,0,.35),0 1px 0 rgba(255,214,160,.4)}
+.laden::before{top:6.5%}
+.laden::after{bottom:6.5%}
+.band{position:absolute;height:3.2%;width:30%;background:linear-gradient(#3a3532,#151210);border-radius:0 40% 40% 0;box-shadow:0 1px 1px rgba(0,0,0,.6);z-index:1}
+.band::before{content:"";position:absolute;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#55504b;box-shadow:inset -1px -1px 1px #000}
+.l .band{left:-4%}
+.r .band{right:-4%;transform:scaleX(-1)}
+.band.o{top:16%}.band.u{bottom:16%}
+.band::before{right:18%}
+.ring{position:absolute;top:50%;width:22%;aspect-ratio:1/1.15;margin-top:-6%;border:3px solid #1c1917;border-radius:50%;box-shadow:1px 2px 2px rgba(0,0,0,.5),inset 1px 1px 0 rgba(255,255,255,.18);z-index:1}
+.ring::before{content:"";position:absolute;top:-28%;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#2a2622}
+.l .ring{right:4%}.r .ring{left:4%}
+
+/* Entwurf-Wähler wie in den anderen Entwürfen */
+.entwurf{position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:4px;background:rgba(33,28,22,.92);color:#fbf7ef;padding:5px;border-radius:999px;font:500 15px var(--serif)}
+.entwurf span{padding:0 8px 0 10px}
+.entwurf a{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;text-decoration:none}
+.entwurf a[aria-current]{background:#fbf7ef;color:#211c16}
+
+@media (min-width:700px){
+  :root{--brett:128px}
+  .leiste{padding:0 18px;height:70px}
+  .leiste .marke,.leiste .trenn{display:flex}
+  .leiste nav{font-size:21px}
+}
+@media (min-width:980px){
+  .hero{min-height:calc(100svh - 70px);padding-bottom:40px}
+  .reihe{flex-direction:row;justify-content:center;gap:clamp(150px,14vw,240px);align-items:flex-start}
+  .fenster{--w:clamp(300px,min(26vw,(100svh - 520px)*.82),440px)}
+  .schild{width:clamp(360px,min(32vw,(100svh - 380px)*1.05),540px)}
+  .ort{margin:2px 0 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  .schild{animation:none}
+  .laden,.text,.oeffnung img{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Bauteile: Edelweiß, Ranke, Schnitz-Filter, Holzverläufe -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gHolz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaa760"/><stop offset=".45" stop-color="#cf843f"/><stop offset="1" stop-color="#a65a22"/>
+    </linearGradient>
+    <linearGradient id="gHolzQuer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9692c"/><stop offset=".5" stop-color="#e3a05a"/><stop offset="1" stop-color="#b9692c"/>
+    </linearGradient>
+    <linearGradient id="gDunkel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a2c12"/><stop offset="1" stop-color="#3a1b09"/>
+    </linearGradient>
+    <radialGradient id="gBlatt" cx="0" cy="0" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0cf"/><stop offset=".55" stop-color="#f5c98e"/><stop offset="1" stop-color="#d89048"/>
+    </radialGradient>
+    <radialGradient id="gKern" cx="0" cy="0" r="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4b964"/><stop offset="1" stop-color="#a8601f"/>
+    </radialGradient>
+    <pattern id="kette" width="12" height="24" patternUnits="userSpaceOnUse">
+      <rect x="4.3" y="9" width="3.4" height="18" rx="1.7" fill="#24201d"/>
+      <rect x="4.9" y="10" width="1" height="15" rx=".5" fill="#8a8178" opacity=".55"/>
+      <ellipse cx="6" cy="6" rx="4.2" ry="6.4" fill="none" stroke="#2a2522" stroke-width="3"/>
+      <ellipse cx="5.2" cy="5" rx="3.3" ry="5.3" fill="none" stroke="#9a9086" stroke-width=".9" opacity=".6"/>
+    </pattern>
+
+    <!-- Geschnitzt: Schlagschatten + Kanten-Licht + Maserung -->
+    <filter id="schnitz" x="-8%" y="-12%" width="116%" height="135%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.4" result="b"/>
+      <feOffset in="b" dx="1.8" dy="2.2" result="b1"/>
+      <feComposite in="SourceAlpha" in2="b1" operator="out" result="hiM"/>
+      <feFlood flood-color="#ffe2b0" flood-opacity=".8"/><feComposite in2="hiM" operator="in" result="hi"/>
+      <feOffset in="b" dx="-1.8" dy="-2.2" result="b2"/>
+      <feComposite in="SourceAlpha" in2="b2" operator="out" result="shM"/>
+      <feFlood flood-color="#3b1704" flood-opacity=".75"/><feComposite in2="shM" operator="in" result="sh"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.11" numOctaves="3" seed="5" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 .22 0 0 0 0 .08 0 0 0 0 .01 1.7 0 0 0 -.62" result="nc"/>
+      <feComposite in="nc" in2="SourceAlpha" operator="in" result="grain"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="db"/>
+      <feOffset in="db" dx="0" dy="3.5" result="dbo"/>
+      <feFlood flood-color="#1e0800" flood-opacity=".6"/><feComposite in2="dbo" operator="in" result="drop"/>
+      <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="grain"/><feMergeNode in="hi"/><feMergeNode in="sh"/></feMerge>
+    </filter>
+    <!-- eingelassene Fläche -->
+    <filter id="vertieft" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.005 0.09" numOctaves="3" seed="9" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 .08 0 0 0 0 .03 0 0 0 0 0 1.6 0 0 0 -.55" result="nc"/>
+      <feComposite in="nc" in2="SourceAlpha" operator="in" result="grain"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="2" dy="4" result="bo"/>
+      <feComposite in="SourceAlpha" in2="bo" operator="out" result="m"/>
+      <feFlood flood-color="#120500" flood-opacity=".85"/><feComposite in2="m" operator="in" result="inner"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="grain"/><feMergeNode in="inner"/></feMerge>
+    </filter>
+
+    <g id="edel">
+      <g fill="url(#gBlatt)" stroke="#8d4a16" stroke-width=".7">
+        <path id="blatt" d="M0 0C4.2-5 5-13 0-21C-5-13-4.2-5 0 0Z"/>
+        <use href="#blatt" transform="rotate(45)"/><use href="#blatt" transform="rotate(90)"/><use href="#blatt" transform="rotate(135)"/>
+        <use href="#blatt" transform="rotate(180)"/><use href="#blatt" transform="rotate(225)"/><use href="#blatt" transform="rotate(270)"/><use href="#blatt" transform="rotate(315)"/>
+        <g transform="rotate(22.5) scale(.72)">
+          <use href="#blatt"/><use href="#blatt" transform="rotate(90)"/><use href="#blatt" transform="rotate(180)"/><use href="#blatt" transform="rotate(270)"/>
+        </g>
+      </g>
+      <g fill="url(#gKern)" stroke="#7a3d10" stroke-width=".5">
+        <circle r="3.4"/><circle cx="4.6" cy="-1.6" r="2.4"/><circle cx="-4.4" cy="-1.8" r="2.4"/><circle cx="0" cy="4.8" r="2.4"/><circle cx="3" cy="3.6" r="1.8"/><circle cx="-3.2" cy="3.4" r="1.8"/><circle cx="0" cy="-4.6" r="2"/>
+      </g>
+    </g>
+
+    <g id="ranke" fill="none" stroke="url(#gHolzQuer)" stroke-linecap="round">
+      <path d="M0 0C18-14 40-16 58-8C76 0 84 14 76 22C68 30 56 24 58 15C60 8 70 9 70 15" stroke-width="5.2"/>
+      <path d="M50-10C66-24 92-26 112-12C118-8 120-2 116 2C112 6 106 2 108-2" stroke-width="4.2"/>
+      <g fill="url(#gHolz)" stroke="#8d4a16" stroke-width=".7">
+        <path d="M22-10C26-24 40-30 50-26C42-20 34-15 22-10Z"/>
+        <path d="M80-20C84-32 98-36 108-31C99-27 90-24 80-20Z"/>
+        <path d="M28-5C32 7 44 12 53 8C45 3 37-1 28-5Z"/>
+        <path d="M90-14C96-4 106-2 113-6C106-10 99-12 90-14Z"/>
+      </g>
+    </g>
+
+    <!-- Rosette für die Leiste -->
+    <g id="rosette">
+      <circle r="20" fill="url(#gHolz)" filter="url(#schnitz)"/>
+      <circle r="16" fill="#8a4518" filter="url(#vertieft)"/>
+      <use href="#edel" transform="scale(.72)" filter="url(#schnitz)"/>
+    </g>
+
+    <!-- Fensterkrone (viewBox 0 0 400 100) -->
+    <g id="krone">
+      <path d="M2 100V70Q2 60 16 58H118C150 58 164 20 200 13C236 20 250 58 282 58H384Q398 60 398 70V100Z" fill="url(#gHolz)" filter="url(#schnitz)"/>
+      <path d="M22 92V74Q22 70 28 70H124C156 70 172 36 200 29C228 36 244 70 276 70H372Q378 70 378 74V92Z" fill="#8f4a1b" filter="url(#vertieft)"/>
+      <g filter="url(#schnitz)">
+        <use href="#ranke" transform="translate(178 70) scale(-.86 .86)"/>
+        <use href="#ranke" transform="translate(222 70) scale(.86)"/>
+        <use href="#edel" transform="translate(200 58) scale(1.25)"/>
+        <circle cx="36" cy="81" r="4" fill="url(#gHolz)"/><circle cx="364" cy="81" r="4" fill="url(#gHolz)"/>
+      </g>
+      <rect x="0" y="95" width="400" height="8" rx="2" fill="url(#gHolzQuer)" filter="url(#schnitz)"/>
+    </g>
+
+    <!-- Fensterbank (viewBox 0 0 400 74) -->
+    <g id="bank">
+      <g filter="url(#schnitz)" fill="url(#gHolz)">
+        <path d="M44 14H356V30C326 30 298 36 268 36C240 36 226 52 200 54C174 52 160 36 132 36C102 36 74 30 44 30Z"/>
+        <path d="M18 14H56V40C56 54 48 62 37 64C26 62 22 54 22 46L18 40Z"/>
+        <path d="M382 14H344V40C344 54 352 62 363 64C374 62 378 54 378 46L382 40Z"/>
+      </g>
+      <rect x="0" y="0" width="400" height="16" rx="3" fill="url(#gHolzQuer)" filter="url(#schnitz)"/>
+      <g filter="url(#schnitz)">
+        <use href="#ranke" transform="translate(184 30) scale(-.6 .6)"/>
+        <use href="#ranke" transform="translate(216 30) scale(.6)"/>
+        <use href="#edel" transform="translate(200 33) scale(.95)"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<header class="leiste">
+  <svg class="rosette" viewBox="-22 -22 44 44" aria-hidden="true"><use href="#rosette"/></svg>
+  <div class="mitte">
+    <a class="marke" href="#oben" aria-label="Bar 2000 Café, nach oben"><img src="img/tasse.png" alt="" width="34" height="40"><span>Bar <b>2000</b> Café</span></a>
+    <span class="trenn" aria-hidden="true"></span>
+    <nav aria-label="Hauptmenü">
+      <a href="#spielecke">Spielecke</a><i aria-hidden="true"></i>
+      <a href="https://bar2000-demo.alex-grunberer.workers.dev/skizze#essen">Menü</a><i aria-hidden="true"></i>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Bar+2000+Caf%C3%A9%2C+Str.+Dursan+16D%2C+39047+St.+Christina+in+Gr%C3%B6den" target="_blank" rel="noopener">Route</a>
+    </nav>
+  </div>
+  <svg class="rosette" viewBox="-22 -22 44 44" aria-hidden="true"><use href="#rosette"/></svg>
+</header>
+
+<main class="hero" id="oben">
+  <h1>Bar 2000 Café in St. Christina, Gröden</h1>
+
+  <div class="schild">
+    <svg viewBox="0 -70 460 320" role="img" aria-label="Bar 2000 Café, S. Cristina">
+      <!-- Ketten -->
+      <rect x="104" y="-74" width="12" height="96" fill="url(#kette)"/>
+      <rect x="344" y="-74" width="12" height="96" fill="url(#kette)"/>
+      <!-- Rahmen -->
+      <path d="M60 30C112 30 150 6 230 6S348 30 400 30H418V48H436V106C450 116 450 140 436 150V202H418V220H400C348 220 310 246 230 246S112 220 60 220H42V202H24V150C10 140 10 116 24 106V48H42V30Z" fill="url(#gHolz)" filter="url(#schnitz)"/>
+      <!-- dunkles Brett -->
+      <path d="M66 46C114 46 154 24 230 24S346 46 394 46H404V62H420V112C430 120 430 136 420 144V188H404V204H394C346 204 306 228 230 228S114 204 66 204H56V188H40V144C30 136 30 120 40 112V62H56V46Z" fill="url(#gDunkel)" filter="url(#vertieft)"/>
+      <path d="M72 56C118 56 158 34 230 34S342 56 388 56H396V70H410V116C418 122 418 134 410 140V180H396V194H388C342 194 302 218 230 218S118 194 72 194H64V180H50V140C42 134 42 122 50 116V70H64V56Z" fill="none" stroke="#d99a55" stroke-opacity=".5" stroke-width="1.4"/>
+      <!-- Ösen -->
+      <g fill="none" stroke="#2c2724" stroke-width="3.4"><circle cx="110" cy="22" r="6"/><circle cx="350" cy="22" r="6"/></g>
+      <!-- Logo -->
+      <image href="img/logo-neu.png" x="112" y="42" width="236" height="146" preserveAspectRatio="xMidYMid meet"/>
+      <!-- Schnitzwerk -->
+      <g filter="url(#schnitz)">
+        <use href="#ranke" transform="translate(118 84) scale(.42)"/>
+        <use href="#ranke" transform="translate(342 84) scale(-.42 .42)"/>
+        <use href="#edel" transform="translate(98 84) scale(.9)"/>
+        <use href="#edel" transform="translate(362 84) scale(.9)"/>
+        <use href="#ranke" transform="translate(212 226) scale(-.5 .5)"/>
+        <use href="#ranke" transform="translate(248 226) scale(.5)"/>
+        <use href="#edel" transform="translate(230 226) scale(1.05)"/>
+      </g>
+    </svg>
+  </div>
+
+  <p class="ort">St. Christina, Gröden</p>
+
+  <div class="reihe">
+    <figure class="fenster">
+      <svg class="krone" viewBox="0 0 400 104" aria-hidden="true"><use href="#krone"/></svg>
+      <div class="rahmen">
+        <div class="oeffnung">
+          <img src="img/fassade-abend.jpg" alt="Die Bar 2000 mit Terrasse, Laternen und Blumenkästen am Abend" width="1400" height="788">
+          <p class="text"><span class="klein">Öffnungszeiten</span><span class="gross">06:00 – 21:00</span><span class="linie">Dienstag Ruhetag</span></p>
+        </div>
+        <div class="laden l" aria-hidden="true"><span class="band o"></span><span class="band u"></span><span class="ring"></span></div>
+        <div class="laden r" aria-hidden="true"><span class="band o"></span><span class="band u"></span><span class="ring"></span></div>
+      </div>
+      <svg class="bank" viewBox="0 0 400 74" aria-hidden="true"><use href="#bank"/></svg>
+    </figure>
+
+    <figure class="fenster" id="spielecke">
+      <svg class="krone" viewBox="0 0 400 104" aria-hidden="true"><use href="#krone"/></svg>
+      <div class="rahmen">
+        <div class="oeffnung">
+          <img src="img/spielecke-kind.jpg" alt="Ein Mädchen malt am bunten Kindertisch in der Spielecke" width="1300" height="975" loading="lazy" style="object-position:60% 40%">
+          <p class="text"><span class="titel">Spielecke</span><span class="linie">Im 2. Stock</span></p>
+        </div>
+        <div class="laden l" aria-hidden="true"><span class="band o"></span><span class="band u"></span><span class="ring"></span></div>
+        <div class="laden r" aria-hidden="true"><span class="band o"></span><span class="band u"></span><span class="ring"></span></div>
+      </div>
+      <svg class="bank" viewBox="0 0 400 74" aria-hidden="true"><use href="#bank"/></svg>
+    </figure>
+  </div>
+</main>
+
+<nav class="entwurf" aria-label="Entwurf wählen"><span>Entwurf</span><a href="https://bar2000-demo.alex-grunberer.workers.dev/">1</a><a href="https://bar2000-demo.alex-grunberer.workers.dev/terrasse">2</a><a href="https://bar2000-demo.alex-grunberer.workers.dev/stube">3</a><a href="https://bar2000-demo.alex-grunberer.workers.dev/skizze">4</a><a href="./" aria-current="page">5</a></nav>
+
+<script>
+  // Läden aufklappen, sobald das erste Bild da ist
+  (function(){
+    var h=document.documentElement, img=document.querySelector('.oeffnung img');
+    function auf(){setTimeout(function(){h.classList.remove('zu')},700)}
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.remove('zu');return}
+    if(img.complete) auf(); else {img.addEventListener('load',auf);img.addEventListener('error',auf)}
+    setTimeout(function(){h.classList.remove('zu')},2500);
+  })();
+</script>
+</body>
+</html>
