@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="de" data-entwurf="4">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bar 2000 Café in St. Christina, Gröden</title>
+<meta name="description" content="Bar 2000 Café in St. Christina, Gröden: Kaffee und Frühstück, Aperitif, Panini und Eis, überdachte Terrasse und Spielecke. 6 bis 21 Uhr, Dienstag Ruhetag. Hunde erlaubt.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@300..700&family=Sofia+Sans+Extra+Condensed:wght@700..900&family=Italiana&display=swap" rel="stylesheet">
+<link rel="icon" href="img/logo-farbe.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Bar 2000 Café","telephone":"+39 339 145 0747",
+ "address":{"@type":"PostalAddress","streetAddress":"Streda Dursan 16D","postalCode":"39047","addressLocality":"St. Christina in Gröden","addressRegion":"Südtirol","addressCountry":"IT"},
+ "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"06:00","closes":"21:00"}],
+ "hasMap":"https://www.google.com/maps?udm&fvr=1&pvq=Cg0vZy8xMWYwMWsxbjg1&vet=10CAAQoqAOahcKEwjI3emA78OYAxUAAAAAHQAAAAAQDg..i&cs=0&um=1&ie=UTF-8&fb=1&gl=it&sa=X&geocode=KT8WTPlhE3hHMdaVor1n2CYV&daddr=Str.+Dursan,+16D,+39047+St.+Christina+In+Groden,+Autonome+Provinz+Bozen+-+S%C3%BCdtirol",
+ "sameAs":["https://www.instagram.com/bar2000santacristina/"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wann hat das Bar 2000 Café in St. Christina geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Von 6 bis 21 Uhr. Dienstag ist Ruhetag, sonst ist die Bar 2000 das ganze Jahr geöffnet."}}, {"@type": "Question", "name": "Wo ist die Bar 2000?", "acceptedAnswer": {"@type": "Answer", "text": "In der Streda Dursan 16D, 39047 St. Christina in Gröden, Südtirol."}}, {"@type": "Question", "name": "Kann man in der Bar 2000 frühstücken?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Der Tag beginnt bei uns mit Frühstück und Kaffee. Das Frühstücksmenü findet ihr unter „Unser Menü“."}}, {"@type": "Question", "name": "Was gibt es in der Bar 2000 zu essen?", "acceptedAnswer": {"@type": "Answer", "text": "Mittags frische Panini, Pizzette, Piadine, Salate und gemischten Aufschnitt, dazu Torten und Eisbecher."}}, {"@type": "Question", "name": "Kann man in St. Christina bei euch einen Aperitif trinken?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Vor dem Abendessen gibt es Aperitif mit Häppchen und Musik. Im Menü stehen auch Destillate, Wein, Bier und alkoholfreie Getränke."}}, {"@type": "Question", "name": "Kann man in der Bar 2000 Geburtstag feiern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, dafür richten wir die Spielecke her. Ein Buffet gibt es nur zu besonderen Anlässen, zum Beispiel zur Erstkommunion oder zum Geburtstag. Meldet euch vorher bei uns."}}, {"@type": "Question", "name": "Sind Hunde erlaubt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, euer Hund darf mitkommen."}}, {"@type": "Question", "name": "Gibt es eine Terrasse?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, eine überdachte Terrasse direkt vor der Bar."}}, {"@type": "Question", "name": "Gibt es WLAN?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, gratis. Das Passwort steht im Menü."}}]}
+</script>
+<style>
+/* Entwurf 4 „Skizze" — gebaut nach der Handskizze vom 26.11.2026:
+   Bar 2000 / Bild 1 mit Slogan / Uhrzeiten / Bild 2 / Spielecke / Vorstellung /
+   Menü Essen / Menü Trinken / restliche Bilder.
+   Eine Schriftfamilie (Sofia Sans + Extra Condensed für Titel), Weinrot aus dem Logo
+   als einziger Akzent. Lauter Moment: das Öffnungszeiten-Schild zwischen den zwei Bildern. */
+:root{
+  --grund:#f7f3ee; --grund2:#efe8df; --tinte:#2a1c15; --grau:#6c5d53; --linie:#ddd1c3;
+  --wein:#000000; --wein-tief:#2b2b2b; --hell:#f8efe5;
+  --text:"Sofia Sans",system-ui,sans-serif;
+  --titel:"Sofia Sans Extra Condensed","Sofia Sans",sans-serif;
+  --rand:clamp(16px,4vw,56px);
+  --breit:1240px;
+  --luft:clamp(10px,1.2vw,16px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--grund);color:var(--tinte);font:400 18px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--titel);font-weight:800;line-height:.95;text-wrap:balance}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--wein);outline-offset:3px}
+.seite{padding:0 var(--rand)}
+.breit{max-width:var(--breit);margin-left:auto;margin-right:auto}
+
+/* Bar 2000 — Kopf: weinrote Leiste, Logo hängt als große Marke in der Mitte */
+:root{--kopf:78px}
+.kopf{position:sticky;top:0;z-index:40;height:var(--kopf);background:var(--wein);display:flex;align-items:center;padding:0 var(--rand)}
+.kopf .links{display:flex;gap:clamp(18px,2.6vw,44px)}
+.kopf nav a{text-decoration:none;color:var(--hell);font-weight:700;font-size:clamp(19px,1.7vw,25px);padding:6px 0;border-bottom:3px solid transparent;transition:border-color .2s}
+.kopf nav a:hover{border-color:#c77d57}
+.marke{--w:238px;position:absolute;left:50%;top:0;transform:translateX(-50%);background:var(--wein);padding:calc(var(--w)*.05) calc(var(--w)*.17) calc(var(--w)*.27);border-radius:0 0 999px 999px;box-shadow:0 10px 28px rgba(30,12,8,.28);transition:padding .25s}
+.marke img{width:var(--w);height:auto;transition:width .25s}
+.kopf.klein .marke{--w:92px}
+section[id],footer[id],details[id]{scroll-margin-top:calc(var(--kopf) + 16px)}
+
+/* Bilder allgemein */
+.bild{margin:0;position:relative;overflow:hidden;background:#3a2a20}
+.bild img{width:100%;height:100%;object-fit:cover}
+
+/* Bild 1: füllt den Bildschirm */
+.hero{height:calc(100svh - var(--kopf));min-height:460px;width:100%}
+.hero img{object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,14,8,0) 52%,rgba(28,14,8,.78));pointer-events:none}
+.titel{position:absolute;z-index:2;left:var(--rand);bottom:clamp(28px,5vw,64px);right:calc(var(--rand) + clamp(150px,14vw,210px)*1.93 + 24px);color:#fff;text-shadow:0 2px 26px rgba(20,10,5,.45)}
+.titel h1{font-size:clamp(46px,6.4vw,102px);line-height:.92}
+.titel h1 span{display:block}
+.kreise{--d:clamp(150px,14vw,210px);--ueber:calc(var(--d)*.07);position:absolute;z-index:3;right:var(--rand);bottom:clamp(24px,4vw,48px);display:flex;align-items:center}
+.kreis{width:var(--d);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:calc(var(--d)*.025);padding:0 calc(var(--d)*.08);box-shadow:0 8px 26px rgba(20,8,6,.38)}
+.kreis + .kreis{margin-left:calc(var(--ueber)*-1)}
+.kreis svg{width:calc(var(--d)*.25);height:calc(var(--d)*.25);fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:calc(var(--d)*.02)}
+.kreis b{font:800 max(14px,calc(var(--d)*.125))/1.05 var(--text);letter-spacing:.005em}
+.kreis small{font:500 max(11px,calc(var(--d)*.075))/1.25 var(--text)}
+.kreis.zeit{background:var(--wein);color:var(--hell);z-index:1;box-shadow:0 8px 26px rgba(20,8,6,.38),inset 0 0 0 calc(var(--d)*.022) rgba(248,239,229,.55)}
+.kreis.zeit b{font-size:max(14px,calc(var(--d)*.135))}
+.kreis.spiel{background:var(--hell);color:var(--wein);z-index:2;box-shadow:0 8px 26px rgba(20,8,6,.38),inset 0 0 0 calc(var(--d)*.022) var(--wein)}
+.kreis.spiel small{font-size:max(11px,calc(var(--d)*.09));font-weight:600}
+
+/* Bild 2 */
+.spiel-bilder{display:grid;grid-template-columns:1fr 1fr;gap:var(--luft);margin-top:var(--luft)}
+.spiel-bild{aspect-ratio:4/3}
+
+/* Textblöcke: Spielecke + Vorstellung */
+.block{display:grid;grid-template-columns:5fr 7fr;gap:clamp(22px,5vw,80px);padding:clamp(52px,7vw,104px) 0}
+.block h2{font-size:clamp(44px,5.4vw,74px)}
+.block .text{max-width:58ch;font-size:clamp(21px,1.7vw,25px)}
+.block .text p + p{margin-top:16px}
+.block .lead{font-size:clamp(26px,2.6vw,36px);line-height:1.38;font-weight:300;max-width:30ch;margin-bottom:22px}
+.block .hinweis{margin-top:26px;color:var(--grau);font-size:clamp(19px,1.5vw,22px)}
+.textlink{color:var(--wein);text-decoration:none;border-bottom:1px solid currentColor;transition:color .2s}
+.textlink:hover{color:var(--tinte)}
+
+/* Getränke-Leiste */
+.getraenke{background:#1c0f07;color:var(--hell);padding:clamp(36px,4vw,60px) var(--rand)}
+.getraenke ul{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.4vw,20px)}
+.getraenke a{display:block;text-decoration:none}
+.getraenke img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.getraenke b{display:block;font:800 italic clamp(23px,2.3vw,34px)/1 var(--titel);text-transform:uppercase;margin-top:0;padding-top:16px;border-top:3px solid #c9a15a}
+.getraenke span{display:block;margin-top:8px;font-size:15px;line-height:1.4;color:rgba(248,239,229,.78)}
+.getraenke a:hover b{color:#e0bd7c}
+
+/* Ihre Speisekarte */
+.karten{padding:clamp(52px,7vw,104px) 0 0}
+.karten h2{font-size:clamp(56px,7vw,104px)}
+.karten > p{color:var(--grau);margin:10px 0 28px}
+.karten a{display:block;background:#fff;box-shadow:0 1px 0 var(--linie),0 10px 30px rgba(60,35,20,.12)}
+.karten img{width:100%;height:auto}
+.karten .gross{display:grid;gap:clamp(14px,2vw,24px)}
+.karten .seiten{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,20px);margin-top:clamp(14px,2vw,24px);align-items:start}
+
+/* Karte */
+.menue{padding:clamp(52px,7vw,104px) 0;border-bottom:1px solid var(--linie);display:grid;grid-template-columns:4fr 8fr;gap:clamp(22px,5vw,80px)}
+.menue-kopf h2{font-size:clamp(56px,7vw,104px)}
+.menue-kopf p{margin-top:16px;color:var(--grau);max-width:28ch}
+.menue-kopf figure{margin:clamp(24px,3vw,40px) 0 0;aspect-ratio:4/5;max-width:340px;overflow:hidden}
+.menue-kopf figure img{width:100%;height:100%;object-fit:cover}
+.liste details{border-bottom:2px solid var(--wein)}
+.liste summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 14px;font:800 clamp(28px,2.8vw,38px)/1 var(--titel);color:var(--wein)}
+.liste summary::-webkit-details-marker{display:none}
+.liste summary::after{content:"+";font:300 34px/1 var(--text)}
+.liste details[open] summary::after{content:"–"}
+.liste ul{columns:2;column-gap:clamp(28px,4vw,56px);padding-bottom:18px}
+.liste li{break-inside:avoid;display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--linie)}
+.liste li b{display:block;font-weight:600;font-size:18px;line-height:1.35}
+.liste li small{display:block;color:var(--grau);font-size:15px;line-height:1.4;margin-top:2px}
+.liste li > span{white-space:nowrap;font-size:17px;text-align:right}
+
+/* Infos */
+.infos{padding:clamp(44px,6vw,80px) 0}
+.infos h2{font-size:clamp(44px,5.4vw,74px);margin-bottom:28px}
+.infos ul{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,3vw,40px)}
+.infos li{border-top:2px solid var(--wein);padding-top:14px}
+.infos b{display:block;font:800 clamp(24px,2.3vw,32px)/1.05 var(--titel)}
+.infos span{display:block;color:var(--grau);font-size:16px;margin-top:6px}
+
+/* Häufige Fragen */
+.faq{padding:clamp(52px,7vw,104px) 0}
+.faq h2{font-size:clamp(44px,5.4vw,74px);margin-bottom:20px}
+.faq > div{max-width:900px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 34px/1 var(--text);color:var(--wein)}
+.faq details[open] summary::after{content:"–"}
+.faq h3{margin:0;font:600 clamp(21px,1.8vw,26px)/1.3 var(--text);color:var(--wein)}
+.faq p{margin:0;padding-bottom:18px;max-width:60ch;font-size:clamp(19px,1.5vw,22px)}
+
+/* Karte als Bildkacheln */
+.getraenke h2{font-size:clamp(44px,5.4vw,74px)}
+.getraenke h2 + p{margin:8px 0 28px;color:rgba(248,239,229,.75)}
+.getraenke ul{row-gap:clamp(24px,3vw,40px)}
+.getraenke b{padding-bottom:2px}
+
+/* Kartenfenster */
+.kartenfenster{width:min(1100px,96vw);max-width:96vw;height:92dvh;max-height:92dvh;margin:auto;padding:0;border:0;background:var(--grund);color:var(--tinte)}
+.kartenfenster[open]{display:flex;flex-direction:column}
+.kartenfenster::backdrop{background:rgba(22,12,8,.85)}
+.kartenfenster header{display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 20px;background:var(--wein);color:var(--hell)}
+.kartenfenster h2{font-size:30px;margin:0}
+.kartenfenster button{background:none;border:0;color:inherit;font-size:38px;line-height:1;cursor:pointer;padding:4px 12px}
+.kartenfenster div{overflow:auto;flex:1;padding:12px}
+.kartenfenster img{display:block;width:100%;max-width:760px;height:auto;margin:0 auto 12px;cursor:zoom-in}
+.kartenfenster img[src*="eis"],.kartenfenster img[src*="panini"],.kartenfenster img[src*="salate"]{max-width:100%}
+.kartenfenster img.gross{width:220%;max-width:none;margin-left:0;cursor:zoom-out}
+
+/* Restliche Bilder */
+.bilder{padding:clamp(52px,7vw,104px) 0 clamp(60px,8vw,120px)}
+.bilder h2{font-size:clamp(44px,5.4vw,74px);margin-bottom:clamp(24px,3vw,40px)}
+.galerie{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:var(--luft)}
+.galerie button{display:block;width:100%;height:100%;aspect-ratio:4/5;border:0;padding:0;background:var(--grund2);cursor:zoom-in;overflow:hidden}
+.galerie button.quer{grid-column:span 2;aspect-ratio:8/5}
+.galerie img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.galerie button:hover img{opacity:.86}
+
+/* Finden */
+.fuss{background:var(--tinte);color:var(--hell)}
+.fuss-grid{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:clamp(28px,5vw,72px);padding:clamp(48px,6vw,80px) 0 clamp(96px,9vw,120px);align-items:start}
+.fuss img{height:112px;width:auto}
+.fuss h2{font-size:30px;margin-bottom:12px;color:#fff}
+.fuss p,.fuss address{font-style:normal;color:rgba(248,239,229,.8);font-size:17px;line-height:1.7}
+.fuss a{text-decoration:none;border-bottom:1px solid rgba(248,239,229,.3);transition:border-color .2s,color .2s}
+.fuss a:hover{color:#fff;border-color:#fff}
+.fuss a.route{display:inline-block;margin-top:16px;padding:12px 22px;border:0;border-radius:40px;background:var(--hell);color:var(--wein);font-weight:700;font-size:19px}
+.fuss a.route:hover{background:#fff;color:var(--wein-tief)}
+
+.entwurf{position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:4px;background:rgba(247,243,238,.96);color:var(--tinte);padding:5px;border-radius:999px;font:600 14px var(--text);box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.entwurf span{padding:0 8px 0 10px}
+.entwurf a{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;text-decoration:none}
+.entwurf a[aria-current]{background:var(--wein);color:var(--hell)}
+
+/* Bildansicht */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(22,12,8,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+.lb.offen{display:flex}
+.lb img{max-width:min(1100px,94vw);max-height:82vh;width:auto;height:auto;object-fit:contain}
+.lb p{margin-top:14px;text-align:center;color:var(--hell)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;padding:10px 18px;line-height:1}
+.lb .x{top:10px;right:10px}.lb .zur{left:4px;top:50%;transform:translateY(-50%)}.lb .vor{right:4px;top:50%;transform:translateY(-50%)}
+
+@media(max-width:1100px) and (min-width:761px){.kopf nav a{font-size:17px}.kopf .links{gap:14px}.marke{--w:176px}}
+@media(max-width:960px){
+  .block,.menue{grid-template-columns:1fr}
+  .menue-kopf figure{display:none}
+  .fuss-grid{grid-template-columns:1fr 1fr}
+  .liste ul{columns:1}
+  .infos ul{grid-template-columns:1fr 1fr}
+  .karten .seiten{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  :root{--kopf:56px}
+  .kopf{padding:0 16px;justify-content:center}
+  .kopf .links{width:100%;justify-content:space-between;gap:8px}
+  .kopf nav a{font-size:18px}
+  .marke{--w:150px;top:var(--kopf)}
+  .kopf.klein .marke{opacity:0;pointer-events:none}
+  .kopf.klein .marke{--w:150px}
+  .titel{right:var(--rand);bottom:78px}
+  .titel h1{font-size:clamp(40px,12vw,64px)}
+  .kreise{--d:150px;right:14px;bottom:192px}
+  .getraenke ul{grid-template-columns:repeat(2,1fr);row-gap:28px}
+}
+@media(max-width:640px){
+  .hero img{object-position:24% 50%}
+  .spiel-bilder{grid-template-columns:1fr}
+  .galerie{grid-template-columns:1fr 1fr}
+  .fuss-grid{grid-template-columns:1fr}
+  .infos ul{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Handy: nichts bewegt sich seitlich, größere Tippflächen, Karte bildschirmfüllend */
+html,body{overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none}
+img{max-width:100%}
+.kartenfenster div{overflow-x:hidden;overscroll-behavior:contain}
+.kartenfenster img.gross{max-width:none}
+@media(min-width:761px){.kartenfenster div{overflow-x:auto}}
+@media(max-width:760px){
+  .kartenfenster{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh}
+  .kartenfenster div{padding:0}
+  .kartenfenster img,.kartenfenster img[src*="eis"],.kartenfenster img[src*="panini"],.kartenfenster img[src*="salate"]{width:100%;max-width:100%;margin:0 0 8px;cursor:default}
+  .kartenfenster button{min-width:48px;min-height:48px}
+  .fuss a:not(.route){display:inline-block;padding:9px 0}
+  .textlink{display:inline-block;padding:8px 0}
+  .entwurf a{min-width:36px;min-height:36px;display:inline-flex;align-items:center;justify-content:center}
+  h1,h2,h3,p,summary{overflow-wrap:break-word}
+}
+@media(max-width:360px){.titel h1{font-size:34px}.kreise{--d:138px}}
+</style>
+</head>
+<body>
+
+<header class="kopf">
+  <nav aria-label="Seitenbereiche">
+    <span class="links"><a href="#spielecke">Spielecke</a><a href="#essen">Menü</a><a href="#anfahrt">Route</a></span>
+  </nav>
+  <a class="marke" href="#" aria-label="Bar 2000 Café, nach oben"><img src="img/logo-neu.png" alt="Bar 2000 Café S. Cristina" width="900" height="557"></a>
+</header>
+
+<main>
+
+  <!-- Bild 1, bildschirmfüllend, mit Öffnungszeiten -->
+  <figure class="bild hero">
+    <img src="img/fassade-abend.jpg" alt="Die Bar 2000 von außen am Abend: Terrasse mit Blumenkästen, Laternen und das Schild Bar Café 2000 Pub" fetchpriority="high" width="1672" height="941">
+    <figcaption>
+      <div class="titel"><h1><span>Bar 2000 Café</span> in St. Christina, Gröden</h1></div>
+      <div class="kreise">
+        <div class="kreis zeit">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5"/><path d="M16 8.5V16l5 3"/></svg>
+          <b>6 bis 21 Uhr</b>
+          <small>Ganzjährig geöffnet<br>Dienstag Ruhetag</small>
+        </div>
+        <div class="kreis spiel">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 39c6 6 32 6 38 0"/><path d="M17 29l-3 9M31 29l3 9"/><path d="M13 21c0-4 4-5 9-5h8l3-6 6-1 4 5-5 3-3 3c0 5-2 9-5 9H17c-3 0-4-4-4-8z"/><path d="M13 20c-4 1-5 5-4 8"/><circle cx="38.500" cy="13" r=".9" fill="currentColor" stroke="none"/></svg>
+          <b>Spielecke</b>
+          <small>Im 2. Stock</small>
+        </div>
+      </div>
+    </figcaption>
+  </figure>
+
+<div class="seite">
+<div class="breit">
+
+  <!-- Vorstellung (Text nach valgardena.it) -->
+  <section class="block" aria-labelledby="bar-titel">
+    <h2 id="bar-titel">Die Bar 2000</h2>
+    <div class="text">
+      <p class="lead">Wir haben eine schöne überdachte Terrasse und ein Obergeschoss, wo ihr die eine oder andere Köstlichkeit genießen oder bei Kaffee oder Aperitif zusammensitzen könnt.</p>
+      <p>Wir beginnen den Tag mit einem ausgiebigen Frühstück und einem guten Kaffee! Mittags servieren wir köstliche frische Panini, Pizzette, Piadine, Salate und gemischten Aufschnitt, und für Naschkatzen haben wir auch Torten und Eisbecher.</p>
+      <p>Natürlich sind wir vor dem Abendessen bereit für einen Aperitif mit ein paar Häppchen und Musik, um den Abend dann mit Freunden ausklingen zu lassen!</p>
+      <p>Gratis WLAN. Dienstag Ruhetag! Sonst sind wir immer für euch da. Wir erwarten euch!</p>
+    </div>
+  </section>
+
+  <!-- Bild 2 + Spielecke -->
+  <section id="spielecke" aria-labelledby="spiel-titel">
+    <div class="spiel-bilder">
+      <figure class="bild spiel-bild">
+        <img src="img/spielecke-kind.jpg" alt="Ein Mädchen malt am Tisch in der Spielecke" loading="lazy" width="1448" height="1086">
+      </figure>
+      <figure class="bild spiel-bild">
+        <img src="img/festtafel-quer.jpg" alt="Festlich gedeckte Tische an der Eckbank in der Spielecke, mit goldenen Ballons zum 25er" loading="lazy" width="1200" height="900">
+      </figure>
+    </div>
+    <div class="block">
+      <h2 id="spiel-titel">Die Spielecke</h2>
+      <div class="text">
+        <p class="hinweis">Geburtstag? Dann richten wir euch die Spielecke her. Ein Buffet gibt es bei uns nur zu besonderen Anlässen, zum Beispiel zur Erstkommunion oder zum Geburtstag. <a class="textlink" href="#anfahrt">Meldet euch bei uns</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+</div>
+
+  <section class="getraenke" id="essen" aria-labelledby="karte-titel">
+    <div class="breit">
+      <h2 id="karte-titel">Unser Menü</h2>
+      <p>Auf ein Bild tippen, dann öffnet sich das Menü.</p>
+      <ul>
+      <li><a href="img/karte/preis-03.jpg" data-karte="preis-03" data-titel="Kaffee"><img src="img/karte-kaffee.jpg" alt="" width="480" height="640" loading="lazy"><b>Kaffee</b></a></li>
+      <li><a href="img/karte/preis-15.jpg" data-karte="preis-15" data-titel="Frühstück"><img src="img/karte-fruehstueck.jpg" alt="" width="480" height="640" loading="lazy"><b>Frühstück</b></a></li>
+      <li><a href="img/karte/preis-02.jpg" data-karte="preis-02" data-titel="Aperitif"><img src="img/getraenk-aperitif.jpg" alt="" width="480" height="640" loading="lazy"><b>Aperitif</b></a></li>
+      <li><a href="img/karte/panini.jpg" data-karte="panini" data-titel="Panini"><img src="img/karte-panini.jpg" alt="" width="480" height="640" loading="lazy"><b>Panini</b></a></li>
+      <li><a href="img/karte/preis-07.jpg" data-karte="preis-07 preis-06" data-titel="Destillate"><img src="img/getraenk-destillate.jpg" alt="" width="480" height="640" loading="lazy"><b>Destillate</b></a></li>
+      <li><a href="img/karte/preis-05.jpg" data-karte="preis-05" data-titel="Wein"><img src="img/getraenk-magdalener.jpg" alt="" width="480" height="640" loading="lazy"><b>Wein</b></a></li>
+      <li><a href="img/karte/preis-05.jpg" data-karte="preis-05" data-titel="Bier"><img src="img/getraenk-bier.jpg" alt="" width="480" height="640" loading="lazy"><b>Bier</b></a></li>
+      <li><a href="img/karte/preis-04.jpg" data-karte="preis-04 preis-14" data-titel="Alkoholfrei"><img src="img/getraenk-alkoholfrei.jpg" alt="" width="480" height="640" loading="lazy"><b>Alkoholfrei</b></a></li>
+      <li><a href="img/karte/salate.jpg" data-karte="salate" data-titel="Salate"><img src="img/karte-salate.jpg" alt="" width="480" height="640" loading="lazy"><b>Salate</b></a></li>
+      <li><a href="img/karte/eis.jpg" data-karte="eis" data-titel="Eis"><img src="img/karte-eis.jpg" alt="" width="480" height="640" loading="lazy"><b>Eis</b></a></li>
+      </ul>
+    </div>
+  </section>
+
+<div class="seite">
+<div class="breit">
+  <!-- Häufige Fragen -->
+  <section class="faq" id="fragen" aria-labelledby="faq-titel">
+    <h2 id="faq-titel">Häufige Fragen</h2>
+    <div>
+      <details><summary><h3>Wann hat das Bar 2000 Café in St. Christina geöffnet?</h3></summary><p>Von 6 bis 21 Uhr. Dienstag ist Ruhetag, sonst ist die Bar 2000 das ganze Jahr geöffnet.</p></details>
+      <details><summary><h3>Wo ist die Bar 2000?</h3></summary><p>In der Streda Dursan 16D, 39047 St. Christina in Gröden, Südtirol.</p></details>
+      <details><summary><h3>Kann man in der Bar 2000 frühstücken?</h3></summary><p>Ja. Der Tag beginnt bei uns mit Frühstück und Kaffee. Das Frühstücksmenü findet ihr unter „Unser Menü“.</p></details>
+      <details><summary><h3>Was gibt es in der Bar 2000 zu essen?</h3></summary><p>Mittags frische Panini, Pizzette, Piadine, Salate und gemischten Aufschnitt, dazu Torten und Eisbecher.</p></details>
+      <details><summary><h3>Kann man in St. Christina bei euch einen Aperitif trinken?</h3></summary><p>Ja. Vor dem Abendessen gibt es Aperitif mit Häppchen und Musik. Im Menü stehen auch Destillate, Wein, Bier und alkoholfreie Getränke.</p></details>
+      <details><summary><h3>Kann man in der Bar 2000 Geburtstag feiern?</h3></summary><p>Ja, dafür richten wir die Spielecke her. Ein Buffet gibt es nur zu besonderen Anlässen, zum Beispiel zur Erstkommunion oder zum Geburtstag. Meldet euch vorher bei uns.</p></details>
+      <details><summary><h3>Sind Hunde erlaubt?</h3></summary><p>Ja, euer Hund darf mitkommen.</p></details>
+      <details><summary><h3>Gibt es eine Terrasse?</h3></summary><p>Ja, eine überdachte Terrasse direkt vor der Bar.</p></details>
+      <details><summary><h3>Gibt es WLAN?</h3></summary><p>Ja, gratis. Das Passwort steht im Menü.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+
+<footer class="fuss seite" id="anfahrt">
+  <div class="fuss-grid breit">
+    <img src="img/logo-neu.png" alt="Bar 2000 Café S. Cristina">
+    <div>
+      <h2>Route</h2>
+      <address>Streda Dursan 16D<br>39047 St. Christina in Gröden</address>
+      <p><a class="route" href="https://www.google.com/maps?udm&amp;fvr=1&amp;pvq=Cg0vZy8xMWYwMWsxbjg1&amp;vet=10CAAQoqAOahcKEwjI3emA78OYAxUAAAAAHQAAAAAQDg..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=it&amp;sa=X&amp;geocode=KT8WTPlhE3hHMdaVor1n2CYV&amp;daddr=Str.+Dursan,+16D,+39047+St.+Christina+In+Groden,+Autonome+Provinz+Bozen+-+S%C3%BCdtirol" target="_blank" rel="noopener">Route in Google Maps</a></p>
+    </div>
+    <div>
+      <h2>Kontakt</h2>
+      <p class="num">Telefon <a href="tel:+393391450747">339 145 0747</a><br>
+      <a href="https://wa.me/393391450747" target="_blank" rel="noopener">WhatsApp</a><br>
+      <a href="https://www.instagram.com/bar2000santacristina/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <div>
+      <h2>Offen</h2>
+      <p>6 bis 21 Uhr<br>Dienstag Ruhetag<br>Sonst das ganze Jahr offen</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="kartenfenster" id="kartenfenster" aria-labelledby="kf-titel">
+  <header><h2 id="kf-titel">Menü</h2><button type="button" aria-label="Schließen">×</button></header>
+  <div></div>
+</dialog>
+
+<nav class="entwurf" aria-label="Entwurf wählen"><span>Entwurf</span><a href="index.html">1</a><a href="terrasse.html">2</a><a href="stube.html">3</a><a href="skizze.html" aria-current="page">4</a></nav>
+
+<script>
+// Kopfleiste: großes Logo oben, beim Scrollen klein
+const kopf=document.querySelector(".kopf"),kopfStand=()=>kopf.classList.toggle("klein",scrollY>40);
+addEventListener("scroll",kopfStand,{passive:true});kopfStand();
+
+// Karte: Bild anklicken öffnet die echte Kartenseite; Tippen auf die Seite vergrößert
+const kf=document.getElementById("kartenfenster"),kfInhalt=kf.querySelector("div");
+document.querySelectorAll("[data-karte]").forEach(a=>a.addEventListener("click",e=>{
+  e.preventDefault();
+  document.getElementById("kf-titel").textContent=a.dataset.titel;
+  const handy=matchMedia("(max-width:760px)").matches,teile={eis:5,panini:3,salate:2};
+  const seiten=a.dataset.karte.split(" ").flatMap(n=>handy&&teile[n]?Array.from({length:teile[n]},(_,i)=>`${n}-${i+1}`):[n]);
+  kfInhalt.innerHTML=seiten.map(n=>`<img src="img/karte/${n}.jpg" alt="Menü ${a.dataset.titel}">`).join("");
+  kf.showModal();kfInhalt.scrollTo(0,0);document.body.style.overflow="hidden";
+}));
+kfInhalt.addEventListener("click",e=>{if(e.target.tagName==="IMG"&&!matchMedia("(max-width:760px)").matches)e.target.classList.toggle("gross")});
+kf.querySelector("button").onclick=()=>kf.close();
+kf.addEventListener("click",e=>{if(e.target===kf)kf.close()});
+kf.addEventListener("close",()=>{document.body.style.overflow=""});
+
+</script>
+</body>
+</html>
